@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-11-27T19:41:34+00:00",
+  "model": "TF-IDF (1-2 grams) + Logistic Regression (scikit-learn Pipeline)",
+  "hyperparameters": {
+    "tfidf": {
+      "ngram_range": "(1, 2)",
+      "sublinear_tf": "True",
+      "stop_words": "english",
+      "min_df": "2"
+    },
+    "logistic_regression": {
+      "C": 10.0,
+      "max_iter": 2000,
+      "random_state": 42
+    }
+  },
+  "classes": [
+    "AI/ML",
+    "Web Development",
+    "Mobile Development",
+    "Cloud/DevOps",
+    "Automation",
+    "Data Analytics"
+  ],
+  "synthetic_test": {
+    "n_samples": 192,
+    "accuracy": 0.8698,
+    "macro_precision": 0.8723,
+    "macro_recall": 0.8698,
+    "macro_f1": 0.8694,
+    "per_class": {
+      "AI/ML": {
+        "precision": 0.9333,
+        "recall": 0.875,
+        "f1": 0.9032
+      },
+      "Web Development": {
+        "precision": 0.8065,
+        "recall": 0.7812,
+        "f1": 0.7937
+      },
+      "Mobile Development": {
+        "precision": 0.8621,
+        "recall": 0.7812,
+        "f1": 0.8197
+      },
+      "Cloud/DevOps": {
+        "precision": 0.8485,
+        "recall": 0.875,
+        "f1": 0.8615
+      },
+      "Automation": {
+        "precision": 0.8158,
+        "recall": 0.9688,
+        "f1": 0.8857
+      },
+      "Data Analytics": {
+        "precision": 0.9677,
+        "recall": 0.9375,
+        "f1": 0.9524
+      }
+    },
+    "confidence_policy": {
+      "threshold": 0.45,
+      "n_confident": 183,
+      "n_uncertain": 9,
+      "coverage": 0.9531,
+      "accuracy_when_confident": 0.9071,
+      "accuracy_when_uncertain": 0.1111
+    }
+  },
+  "handwritten_test": {
+    "n_samples": 60,
+    "accuracy": 0.85,
+    "macro_precision": 0.8738,
+    "macro_recall": 0.85,
+    "macro_f1": 0.8556,
+    "per_class": {
+      "AI/ML": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "Web Development": {
+        "precision": 0.6429,
+        "recall": 0.9,
+        "f1": 0.75
+      },
+      "Mobile Development": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474
+      },
+      "Cloud/DevOps": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889
+      },
+      "Automation": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "Data Analytics": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474
+      }
+    },
+    "confidence_policy": {
+      "threshold": 0.45,
+      "n_confident": 43,
+      "n_uncertain": 17,
+      "coverage": 0.7167,
+      "accuracy_when_confident": 0.907,
+      "accuracy_when_uncertain": 0.7059
+    }
+  },
+  "notes": [
+    "Training data is synthetic (template generated). synthetic_test is a random split of it and is therefore optimistic.",
+    "handwritten_test is a separate set of messy, realistic inquiries never used in training or tuning; treat it as the more honest estimate. It is small (60 rows), so expect wide uncertainty.",
+    "The classifier is not production-ready."
+  ]
+}

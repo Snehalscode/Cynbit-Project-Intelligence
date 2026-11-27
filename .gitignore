@@ -1,0 +1,19 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime data (analysis history is per-user)
+data/processed/analysis_history.db
+*.db
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

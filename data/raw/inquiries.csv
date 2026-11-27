@@ -1,0 +1,961 @@
+text,category
+We are a e-learning startup. Currently everything is manual and we want a multi region deployment with load balancing. We want it live in 3 months. We currently use spreadsheets. Later we may also want a data lake and reporting layer.,Cloud/DevOps
+Our e-learning startup wants a mobile app so bookings can use it on their phones. Later we may also want a SaaS web application built with React and Node.,Mobile Development
+can you build to automate repetitive data entry from google sheets? we run a restaurant group. we have a few people who can test it.,Automation
+need to containerise our apps with Docker and Kubernetes We want it live in 6 weeks.,Cloud/DevOps
+Our travel agency wants a redesign of our existing website. We have about 1000 users.,Web Development
+need a responsive website for our business with SEO We have a few people who can test it.,Web Development
+We are a telecom provider and need an iPhone app with GPS and camera features. Reports for management would be nice.,Mobile Development
+Need help with to containerise our apps with Docker and Kubernetes.,Cloud/DevOps
+a saas web application where customers can log in please,Web Development
+looking for a recommendation engine for our bookings,AI/ML
+We are a farm cooperative and need a React Native app available on the Play Store and App Store. We have a few people who can test it. We have a few people who can test it.,Mobile Development
+high availability and disaster recovery on azure please we have a few people who can test it. reports for management would be nice.,Cloud/DevOps
+We are a logistics company and need a script to scrape competitor prices every night. Please share a rough estimate. Later we may also want a Flutter app so students can use it on their phones.,Automation
+a native Android application for students for a HR consultancy - what would it take? We want it live in 4 months. We currently use spreadsheets.,Mobile Development
+Looking for a React Native app for our customers for our car dealership. Reports for management would be nice. Later we may also want auto scaling so the system survives traffic spikes.,Mobile Development
+i represent a e-learning startup. our requirement: an android app that works offline. our team is small and non-technical.,Mobile Development
+"hi, i run a real estate agency. we would like to automate repetitive data entry from tally. budget is around inr 8 lakh. it needs to work with our existing system.",Automation
+Can you build analysis of revenue to find trends? We run a telecom provider. We have about 200 users.,Data Analytics
+customer cohort and retention analysis please,Data Analytics
+We are a travel agency and need a data warehouse combining data from Salesforce and other sources. Please share a rough estimate. Later we may also want a redesign of our existing website.,Data Analytics
+an ai-powered quality inspection system for a private hospital - what would it take? we want it live in 6 weeks.,AI/ML
+looking for to migrate our servers to Google Cloud We already have some data in Excel. We have about 5000 users.,Cloud/DevOps
+"Hi, I run a manufacturing plant. We would like a web application to manage members. Reports for management would be nice.",Web Development
+"Hi, I run a travel agency. We would like a React Native app with in-app payments. Not sure about the technical details.",Mobile Development
+We have a project: a recommendation engine for our shipments. Company type: HR consultancy. Please share a rough estimate. Later we may also want a full stack web app with user roles and an admin area.,AI/ML
+can you build natural language search across resumes? we run a construction company. reports for management would be nice. we currently use spreadsheets.,AI/ML
+"Can you build a React Native app for our vehicles? We run a manufacturing plant. Budget is around $25,000.",Mobile Development
+We are a farm cooperative. Currently everything is manual and we want a multi region deployment with load balancing. Our team is small and non-technical. Reports for management would be nice. Later we may also want business intelligence on support performance.,Cloud/DevOps
+need help with a mobile app for field staff to manage students. we already have some data in excel. later we may also want infrastructure as code using terraform on aws.,Mobile Development
+we are a logistics company and need a web platform connecting suppliers with our team.,Web Development
+Need help with ETL pipelines to clean and merge our data. Budget is around 5 lakh. Later we may also want an Android app with push notifications.,Data Analytics
+"need monitoring, logging and alerting for our infrastructure Budget is around INR 8 lakh.",Cloud/DevOps
+I represent a pharmacy. Our requirement: a script to scrape competitor prices every night. We have a few people who can test it.,Automation
+We are a clinic. Currently everything is manual and we want a workflow automation for approvals.,Automation
+Our regional bank wants to sync spreadsheets with HubSpot automatically. We already have some data in Excel. Later we may also want customer cohort and retention analysis.,Automation
+"We are a clothing brand and need a multi region deployment with load balancing. Budget is around $25,000.",Cloud/DevOps
+"Hi, I run a manufacturing plant. We would like monitoring, logging and alerting for our infrastructure. We have about 50 users. Later we may also want SQL reporting and charts for marketing spend.",Cloud/DevOps
+OCR and NLP to extract information from scanned documents for a hotel chain - what would it take? Open to your suggestions. We currently use spreadsheets. Later we may also want business intelligence on profit margins.,AI/ML
+We have a project: to add AI to our existing lead scoring process. Company type: farm cooperative. Budget is around INR 8 lakh. We already have some data in Excel.,AI/ML
+"Hi, I run a clothing brand. We would like to move from on-premise servers to AWS. Please share a rough estimate. We have a few people who can test it.",Cloud/DevOps
+an android app with in-app payments please,Mobile Development
+Looking for a smart lead scoring solution using machine learning for our construction company. We currently use spreadsheets.,AI/ML
+Our non-profit wants a cross platform mobile app with push notifications. Please share a rough estimate.,Mobile Development
+Our real estate agency wants to move our database and storage to Google Cloud. Reports for management would be nice. Later we may also want a native Android application for members.,Cloud/DevOps
+looking for to automate invoice processing between hubspot and our accounts for our e-learning startup. later we may also want a booking website built with react and node.,Automation
+We are a hotel chain and need to move from on-premise servers to the cloud. It needs to work with our existing system. It needs to work with our existing system.,Cloud/DevOps
+"hi, i run a telecom provider. we would like a marketplace website. later we may also want customer cohort and retention analysis.",Web Development
+need business intelligence on production output it should be secure and easy to use.,Data Analytics
+We are a car dealership and need to add AI to our existing appointment management process. We have about 200 users.,AI/ML
+Can you build Power BI or Tableau reports for sales? We run a pharmacy. Please share a rough estimate.,Data Analytics
+Need help with a cross platform mobile app with push notifications. We already have some data in Excel.,Mobile Development
+Need help with a script to scrape competitor prices every night. Not sure about the technical details. Later we may also want a responsive website for our business with SEO.,Automation
+looking for a dashboard to visualise marketing spend,Data Analytics
+a cross platform mobile app that works offline for a regional bank - what would it take? We already have some data in Excel.,Mobile Development
+"Hi, I run a logistics company. We would like speech to text transcription and intent detection on support tickets. Budget is around 5 lakh. We already have some data in Excel.",AI/ML
+looking for an iphone app so orders can use it on their phones for our restaurant group. later we may also want to auto generate documents and contracts from templates.,Mobile Development
+Our media house wants AI to automatically classify reviews. Budget is around $3000. Later we may also want a React Native app for our products.,AI/ML
+We are a hotel chain and need a Flutter app with GPS and camera features.,Mobile Development
+Looking for a Django or Laravel web application for orders for our HR consultancy. Reports for management would be nice.,Web Development
+looking for to add AI to our existing quality inspection process,AI/ML
+Our logistics company wants OCR and NLP to extract information from resumes. It needs to work with our existing system. Not sure about the technical details.,AI/ML
+a Flutter app with in-app payments for a non-profit - what would it take? It should be secure and easy to use.,Mobile Development
+We are a pharmacy. Currently everything is manual and we want help reducing our DigitalOcean costs. Reports for management would be nice. Later we may also want to automate repetitive data entry from Tally.,Cloud/DevOps
+our media house wants to eliminate manual copy paste between systems. reports for management would be nice. later we may also want a django or laravel web application for members.,Automation
+Can you build a fraud and anomaly detection model? We run a hotel chain. Budget is around $10k.,AI/ML
+Need help with a responsive website for our business with SEO. Later we may also want to automate invoice processing between Salesforce and our accounts.,Web Development
+looking for an iphone app with gps and camera features for our logistics company. our team is small and non-technical. our team is small and non-technical.,Mobile Development
+Need help with a bot that downloads files from a portal and saves them. Budget is around $10k.,Automation
+our manufacturing plant wants an llm powered summarisation tool for scanned documents. it needs to work with our existing system. open to your suggestions. later we may also want a django or laravel web application for bookings.,AI/ML
+Looking for a browser based tool for tracking members for our law firm.,Web Development
+Our private hospital wants a data warehouse combining data from Shopify and other sources. We currently use spreadsheets.,Data Analytics
+We are a manufacturing plant and need a bot that downloads files from a portal and saves them. We have about 50 users.,Automation
+need sql reporting and charts for website traffic we currently use spreadsheets. later we may also want automatic follow up emails and reminders for shipments.,Data Analytics
+Power BI or Tableau reports for delivery times for a logistics company - what would it take? Not sure about the technical details. We have about 1000 users.,Data Analytics
+"Hi, I run a clothing brand. We would like to auto generate documents and contracts from templates. Reports for management would be nice. We have a few people who can test it.",Automation
+"looking for speech to text transcription and intent detection on call recordings Our team is small and non-technical. Budget is around $25,000.",AI/ML
+Need help with to automate employee onboarding steps. Not sure about the technical details.,Automation
+a redesign of our existing website for a e-learning startup - what would it take? budget is around $3000. later we may also want an ai assistant for our support team.,Web Development
+"Hi, I run a car dealership. We would like a native Android application for suppliers. We have about 1000 users. Later we may also want a recommendation engine for our vehicles.",Mobile Development
+a content website with a blog and contact forms for a telecom provider - what would it take? it needs to work with our existing system. budget is around 5 lakh.,Web Development
+Our logistics company wants to automate invoice processing between SAP and our accounts.,Automation
+"Hi, I run a retail chain. We would like CI/CD pipelines for our application. Please share a rough estimate.",Cloud/DevOps
+need ci/cd pipelines for our application,Cloud/DevOps
+"Hi, I run a regional bank. We would like one report that compares production output and sales. We want it live in 3 months. We already have some data in Excel.",Data Analytics
+I represent a media house. Our requirement: a companion app for phones and tablets. Our team is small and non-technical.,Mobile Development
+I represent a construction company. Our requirement: a recommendation engine for our suppliers.,AI/ML
+We are a car dealership. Currently everything is manual and we want a swift iOS application for our staff. It needs to work with our existing system.,Mobile Development
+I represent a insurance firm. Our requirement: a recommendation engine for our vehicles. It needs to work with our existing system.,AI/ML
+we have a project: automatic daily reports sent by email. company type: school. we have a few people who can test it. later we may also want to move our database and storage to the cloud.,Automation
+need help with automatic daily reports sent by email. we have a few people who can test it. later we may also want ai powered document review for our staff.,Automation
+Our travel agency wants to move our database and storage to the cloud. Open to your suggestions. We already have some data in Excel.,Cloud/DevOps
+"hi, i run a law firm. we would like an ai chatbot that answers questions using our customer emails. please share a rough estimate.",AI/ML
+to migrate our servers to the cloud for a travel agency - what would it take? reports for management would be nice. budget is around $3000.,Cloud/DevOps
+Can you build a responsive website for our business with SEO? We run a media house. Please share a rough estimate.,Web Development
+"hi, i run a hr consultancy. we would like a responsive website for our business with seo. we have a few people who can test it. our team is small and non-technical.",Web Development
+need OCR and NLP to extract information from reviews We already have some data in Excel.,AI/ML
+"we are a farm cooperative and need a companion app for phones and tablets. budget is around $25,000. later we may also want to secure our cloud environment and manage secrets.",Mobile Development
+We have a project: to sync spreadsheets with QuickBooks automatically. Company type: school. We currently use spreadsheets.,Automation
+a SaaS web application with online payments please,Web Development
+"hi, i run a construction company. we would like a react native app so vehicles can use it on their phones. we want it live in 4 months.",Mobile Development
+"can you build monthly analytics reports covering delivery times? we run a telecom provider. budget is around $25,000.",Data Analytics
+Need help with CI/CD pipelines for our application.,Cloud/DevOps
+Can you build to automate invoice processing between Gmail and our accounts? We run a clothing brand. Please share a rough estimate. It should be secure and easy to use. Later we may also want automated deployments with zero downtime.,Automation
+a content website with a blog and contact forms for a private hospital - what would it take? budget is around $3000.,Web Development
+We are a insurance firm and need an AI chatbot that answers questions using our call recordings. Later we may also want a cross platform mobile app available on the Play Store and App Store.,AI/ML
+Our pharmacy wants analysis of marketing spend to find trends. We have about 5000 users.,Data Analytics
+we are a logistics company. currently everything is manual and we want a responsive website for our business with seo. later we may also want monthly analytics reports covering marketing spend.,Web Development
+we are a insurance firm. currently everything is manual and we want an android app so bookings can use it on their phones. we have a few people who can test it. it needs to work with our existing system.,Mobile Development
+"Hi, I run a law firm. We would like a workflow automation for approvals. It needs to work with our existing system.",Automation
+need help with a mobile app for field staff to manage orders.,Mobile Development
+we are a school and need to eliminate manual copy paste between systems. later we may also want sentiment analysis on invoices.,Automation
+We are a e-learning startup and need speech to text transcription and intent detection on reviews. Reports for management would be nice.,AI/ML
+We have a project: a data lake and reporting layer. Company type: travel agency. Our team is small and non-technical. Later we may also want a forecasting model for machine downtime.,Data Analytics
+looking for an ios and android app with in-app payments it needs to work with our existing system. later we may also want image recognition to detect defects in cctv footage.,Mobile Development
+Our school wants high availability and disaster recovery on AWS. Reports for management would be nice. Not sure about the technical details.,Cloud/DevOps
+We have a project: to secure our cloud environment and manage secrets. Company type: car dealership. Later we may also want customer cohort and retention analysis.,Cloud/DevOps
+we are a hr consultancy. currently everything is manual and we want a forecasting model for loan defaults. not sure about the technical details.,AI/ML
+Looking for automatic follow up emails and reminders for vehicles for our media house. We already have some data in Excel.,Automation
+We have a project: a cross platform mobile app that works offline. Company type: e-learning startup. Please share a rough estimate. Budget is around $3000.,Mobile Development
+Need help with a Django or Laravel web application for staff.,Web Development
+a Flutter app with GPS and camera features please We currently use spreadsheets.,Mobile Development
+need business intelligence on revenue,Data Analytics
+need a full stack web app with user roles and an admin area Our team is small and non-technical. Later we may also want predictive analytics using artificial intelligence for machine downtime.,Web Development
+Looking for an AI-powered dynamic pricing system for our logistics company. Budget is around $10k. Later we may also want KPI reporting on employee productivity for management.,AI/ML
+We have a project: a dashboard to visualise revenue. Company type: law firm. Our team is small and non-technical.,Data Analytics
+we are a media house and need a responsive website for our business with seo. it needs to work with our existing system.,Web Development
+I represent a restaurant group. Our requirement: a mobile app for field staff to manage orders. We want it live in 3 months. We have a few people who can test it. Later we may also want to move from on-premise servers to DigitalOcean.,Mobile Development
+Need help with a responsive website for our business with SEO. Not sure about the technical details. Please share a rough estimate.,Web Development
+We are a telecom provider and need analysis of employee productivity to find trends.,Data Analytics
+"We have a project: to automate invoice processing between Tally and our accounts. Company type: law firm. Budget is around $25,000.",Automation
+We are a regional bank and need to automate invoice processing between Gmail and our accounts. We have about 50 users. It needs to work with our existing system.,Automation
+Looking for a native Android application for orders for our HR consultancy. Reports for management would be nice.,Mobile Development
+"hi, i run a insurance firm. we would like a computer vision solution that works on product photos. it needs to work with our existing system.",AI/ML
+"Hi, I run a non-profit. We would like to sync spreadsheets with HubSpot automatically. Open to your suggestions. Please share a rough estimate.",Automation
+Can you build a computer vision solution that works on scanned documents? We run a manufacturing plant. We want it live in 3 months.,AI/ML
+a bot that downloads files from a portal and saves them please it should be secure and easy to use. it should be secure and easy to use.,Automation
+We have a project: a swift iOS application for our bookings. Company type: school.,Mobile Development
+Need help with an AI chatbot that answers questions using our call recordings.,AI/ML
+a computer vision solution that works on call recordings for a real estate agency - what would it take? reports for management would be nice. budget is around inr 8 lakh.,AI/ML
+our media house wants an android app with in-app payments. open to your suggestions. we want it live in 4 months.,Mobile Development
+Can you build a content website with a blog and contact forms? We run a media house. Please share a rough estimate.,Web Development
+need help with a booking website where orders can log in. budget is around $10k. we currently use spreadsheets. later we may also want to move our database and storage to digitalocean.,Web Development
+We are a retail chain and need analysis of marketing spend to find trends. It needs to work with our existing system. Later we may also want a DevOps engineer to set up staging and production on Azure.,Data Analytics
+I represent a real estate agency. Our requirement: a responsive website for our business with SEO.,Web Development
+need help with a single view of marketing spend across all branches. reports for management would be nice.,Data Analytics
+power bi or tableau reports for customer behaviour please we have a few people who can test it.,Data Analytics
+I represent a gym chain. Our requirement: an iOS and Android app with in-app payments. Not sure about the technical details.,Mobile Development
+i represent a manufacturing plant. our requirement: a mobile ordering app for vehicles. it should be secure and easy to use. we currently use spreadsheets. later we may also want business intelligence on customer behaviour.,Mobile Development
+Can you build customer cohort and retention analysis? We run a telecom provider. It needs to work with our existing system. Later we may also want a company website with a CMS.,Data Analytics
+We have a project: business intelligence on marketing spend. Company type: restaurant group.,Data Analytics
+Can you build an iOS and Android app with GPS and camera features? We run a clinic. It needs to work with our existing system.,Mobile Development
+to automate employee onboarding steps for a restaurant group - what would it take? We already have some data in Excel. Budget is around 5 lakh. Later we may also want a Flutter app for our students.,Automation
+looking for monthly analytics reports covering inventory It should be secure and easy to use. It should be secure and easy to use.,Data Analytics
+I represent a construction company. Our requirement: a bot that downloads files from a portal and saves them. We want it live in 6 weeks.,Automation
+a booking website where orders can log in for a real estate agency - what would it take? budget is around $3000. it needs to work with our existing system.,Web Development
+Our manufacturing plant wants a progressive web app for staff. We already have some data in Excel.,Web Development
+"hi, i run a clinic. we would like to containerise our apps with docker and kubernetes. not sure about the technical details.",Cloud/DevOps
+Need help with automatic daily reports sent by email. Later we may also want a single view of production output across all branches.,Automation
+We are a telecom provider. Currently everything is manual and we want auto scaling so the system survives traffic spikes. It needs to work with our existing system. We already have some data in Excel.,Cloud/DevOps
+looking for a computer vision solution that works on cctv footage for our construction company. not sure about the technical details. please share a rough estimate.,AI/ML
+We are a telecom provider. Currently everything is manual and we want a Django or Laravel web application for students. We currently use spreadsheets.,Web Development
+We have a project: a data warehouse combining data from Excel and other sources. Company type: real estate agency.,Data Analytics
+need infrastructure as code using Terraform on Azure We currently use spreadsheets.,Cloud/DevOps
+We have a project: a companion app for phones and tablets. Company type: real estate agency. It should be secure and easy to use. It should be secure and easy to use.,Mobile Development
+"Hi, I run a law firm. We would like a data lake and reporting layer. We have a few people who can test it.",Data Analytics
+need a forecasting model for product demand Later we may also want a companion app for phones and tablets.,AI/ML
+looking for a browser based tool for tracking customers We have a few people who can test it.,Web Development
+"Hi, I run a law firm. We would like image recognition to detect defects in scanned documents. Not sure about the technical details. It should be secure and easy to use.",AI/ML
+we have a project: an android app for our members. company type: law firm.,Mobile Development
+looking for a script to scrape competitor prices every night for our telecom provider. later we may also want a smart inventory management solution using machine learning.,Automation
+Our real estate agency wants predictive analytics using artificial intelligence for energy usage.,AI/ML
+we are a clothing brand and need an ios and android app with in-app payments. we have about 200 users. later we may also want a dashboard to visualise employee productivity.,Mobile Development
+We are a real estate agency. Currently everything is manual and we want to move from on-premise servers to Google Cloud.,Cloud/DevOps
+I represent a law firm. Our requirement: a redesign of our existing website. It needs to work with our existing system. Later we may also want a mobile app for field staff to manage bookings.,Web Development
+We are a regional bank and need an Android app with GPS and camera features. We already have some data in Excel. Later we may also want a fraud and anomaly detection model.,Mobile Development
+"Hi, I run a manufacturing plant. We would like infrastructure as code using Terraform on AWS. Reports for management would be nice. Our team is small and non-technical. Later we may also want a companion app for phones and tablets.",Cloud/DevOps
+Our hotel chain wants a web based CRM built with React and Node. Budget is around 5 lakh. We have a few people who can test it.,Web Development
+We have a project: a bot that downloads files from a portal and saves them. Company type: school. Open to your suggestions. Please share a rough estimate. Later we may also want a progressive web app for tenants.,Automation
+AI powered dynamic pricing for our patients for a car dealership - what would it take? We currently use spreadsheets.,AI/ML
+I represent a restaurant group. Our requirement: high availability and disaster recovery on Azure. We already have some data in Excel.,Cloud/DevOps
+a mobile app that works offline for a insurance firm - what would it take? Not sure about the technical details.,Mobile Development
+We have a project: to secure our cloud environment and manage secrets. Company type: school. It should be secure and easy to use. Our team is small and non-technical.,Cloud/DevOps
+Need help with a multi region deployment with load balancing. Later we may also want predictive analytics using artificial intelligence for patient no-shows.,Cloud/DevOps
+looking for a progressive web app for vehicles Open to your suggestions.,Web Development
+We are a HR consultancy and need a fraud and anomaly detection model. It needs to work with our existing system.,AI/ML
+Need help with to sync spreadsheets with Slack automatically. Not sure about the technical details.,Automation
+We are a construction company. Currently everything is manual and we want to integrate Zoho and WhatsApp so nobody retypes suppliers. Our team is small and non-technical. Our team is small and non-technical.,Automation
+We are a construction company. Currently everything is manual and we want analysis of profit margins to find trends.,Data Analytics
+can you build a script to scrape competitor prices every night? we run a retail chain. later we may also want sql reporting and charts for attendance.,Automation
+looking for power bi or tableau reports for attendance for our e-learning startup. later we may also want an android app available on the play store and app store.,Data Analytics
+I represent a school. Our requirement: to move our database and storage to the cloud. It needs to work with our existing system.,Cloud/DevOps
+Looking for to eliminate manual copy paste between systems for our retail chain. We have about 50 users.,Automation
+need to move our database and storage to digitalocean budget is around $10k.,Cloud/DevOps
+Need help with to automate invoice processing between Gmail and our accounts.,Automation
+need help with a mobile app so customers can use it on their phones. later we may also want to secure our cloud environment and manage secrets.,Mobile Development
+Need help with a vendor registration portal where shipments can log in.,Web Development
+sentiment analysis on resumes please We want it live in 3 months.,AI/ML
+Need help with to containerise our apps with Docker and Kubernetes. Please share a rough estimate. Please share a rough estimate. Later we may also want a mobile app so bookings can use it on their phones.,Cloud/DevOps
+"hi, i run a car dealership. we would like a multi region deployment with load balancing. we have a few people who can test it. later we may also want analysis of delivery times to find trends.",Cloud/DevOps
+We are a travel agency. Currently everything is manual and we want customer cohort and retention analysis.,Data Analytics
+We are a real estate agency. Currently everything is manual and we want a React Native app available on the Play Store and App Store.,Mobile Development
+"Hi, I run a hotel chain. We would like an online store with a product catalogue and checkout. Later we may also want a recommendation engine for our members.",Web Development
+We have a project: to eliminate manual copy paste between systems. Company type: restaurant group. Not sure about the technical details.,Automation
+We are a farm cooperative and need a script to scrape competitor prices every night. It should be secure and easy to use. It should be secure and easy to use.,Automation
+Our insurance firm wants Power BI or Tableau reports for production output. We already have some data in Excel. Later we may also want to sync spreadsheets with Tally automatically.,Data Analytics
+Our car dealership wants a DevOps engineer to set up staging and production on AWS. We want it live in 4 months.,Cloud/DevOps
+Can you build to automate employee onboarding steps? We run a farm cooperative. It should be secure and easy to use.,Automation
+Need help with infrastructure as code using Terraform on DigitalOcean. We want it live in 3 months. We have about 50 users.,Cloud/DevOps
+Looking for to automate invoice processing between HubSpot and our accounts for our law firm.,Automation
+Looking for an iPhone app with in-app payments for our non-profit. We have a few people who can test it. Later we may also want automatic follow up emails and reminders for staff.,Mobile Development
+We have a project: an AI assistant for our support team. Company type: law firm. Later we may also want a mobile app available on the Play Store and App Store.,AI/ML
+we have a project: ci/cd pipelines for our application. company type: e-learning startup.,Cloud/DevOps
+analysis of attendance to find trends for a gym chain - what would it take? We already have some data in Excel.,Data Analytics
+need an online store with a product catalogue and checkout We have about 50 users. We already have some data in Excel. Later we may also want image recognition to detect defects in scanned documents.,Web Development
+Can you build a computer vision solution that works on contracts? We run a travel agency. It needs to work with our existing system. We want it live in 4 months. Later we may also want a data warehouse combining data from Google Sheets and other sources.,AI/ML
+"need a Flutter app with in-app payments Budget is around $25,000.",Mobile Development
+we are a insurance firm. currently everything is manual and we want a script to scrape competitor prices every night. we already have some data in excel.,Automation
+"Hi, I run a regional bank. We would like a web platform connecting bookings with our team. It should be secure and easy to use. Later we may also want a React Native app for our vehicles.",Web Development
+"Hi, I run a law firm. We would like to automate employee onboarding steps. Please share a rough estimate. Later we may also want a mobile app for field staff to manage staff.",Automation
+i represent a hotel chain. our requirement: a customer portal with online payments. it should be secure and easy to use. later we may also want a devops engineer to set up staging and production on azure.,Web Development
+Our non-profit wants to secure our cloud environment and manage secrets. We have about 1000 users. Later we may also want one report that compares profit margins and attendance.,Cloud/DevOps
+looking for an iOS and Android app with in-app payments,Mobile Development
+looking for customer cohort and retention analysis We already have some data in Excel. Later we may also want an online quotation tool with online payments.,Data Analytics
+looking for a neural network that can predict loan defaults it needs to work with our existing system. later we may also want a progressive web app for shipments.,AI/ML
+"Hi, I run a real estate agency. We would like a content website with a blog and contact forms.",Web Development
+we have a project: a mobile app for field staff to manage shipments. company type: real estate agency. budget is around $10k.,Mobile Development
+"I represent a clothing brand. Our requirement: a machine learning model to predict equipment failures. We have about 1000 users. Later we may also want monitoring, logging and alerting for our infrastructure.",AI/ML
+Can you build to add AI to our existing lead scoring process? We run a law firm.,AI/ML
+looking for a full stack web app with user roles and an admin area We already have some data in Excel.,Web Development
+a data warehouse combining data from Tally and other sources please Later we may also want to move our database and storage to the cloud.,Data Analytics
+Looking for infrastructure as code using Terraform on the cloud for our clothing brand. Not sure about the technical details.,Cloud/DevOps
+automatic daily reports sent by email for a real estate agency - what would it take? Open to your suggestions.,Automation
+need a browser based tool for tracking bookings Budget is around $3000. We want it live in 6 weeks.,Web Development
+We have a project: to integrate Google Sheets and Shopify so nobody retypes staff. Company type: car dealership.,Automation
+need help with a content website with a blog and contact forms. not sure about the technical details. later we may also want a recommendation engine for our customers.,Web Development
+an ecommerce website please We have a few people who can test it.,Web Development
+We have a project: to move from on-premise servers to DigitalOcean. Company type: farm cooperative. Our team is small and non-technical. Not sure about the technical details.,Cloud/DevOps
+I represent a e-learning startup. Our requirement: to auto generate documents and contracts from templates.,Automation
+We are a regional bank and need a data warehouse combining data from Slack and other sources. Our team is small and non-technical.,Data Analytics
+We are a insurance firm and need an LLM powered summarisation tool for scanned documents. We have about 5000 users. Not sure about the technical details.,AI/ML
+I represent a logistics company. Our requirement: an Android app that works offline. It should be secure and easy to use.,Mobile Development
+I represent a retail chain. Our requirement: help reducing our AWS costs. Reports for management would be nice.,Cloud/DevOps
+"hi, i run a non-profit. we would like a workflow automation for approvals. budget is around inr 8 lakh.",Automation
+need a data warehouse combining data from Salesforce and other sources Later we may also want a Flutter app with GPS and camera features.,Data Analytics
+need help with to move from on-premise servers to aws. we currently use spreadsheets.,Cloud/DevOps
+looking for a data warehouse combining data from HubSpot and other sources,Data Analytics
+Looking for a web based CRM where patients can log in for our clothing brand.,Web Development
+Can you build a mobile app with in-app payments? We run a manufacturing plant.,Mobile Development
+"Hi, I run a pharmacy. We would like SQL reporting and charts for attendance. We already have some data in Excel. We already have some data in Excel.",Data Analytics
+an ai assistant for our support team for a clinic - what would it take? please share a rough estimate.,AI/ML
+"hi, i run a law firm. we would like a multi region deployment with load balancing.",Cloud/DevOps
+We have a project: a swift iOS application for our staff. Company type: construction company. Not sure about the technical details. Later we may also want infrastructure as code using Terraform on Azure.,Mobile Development
+to migrate our servers to Google Cloud please We already have some data in Excel. Later we may also want an Android app with in-app payments.,Cloud/DevOps
+We have a project: a single view of attendance across all branches. Company type: hotel chain. We already have some data in Excel. Please share a rough estimate. Later we may also want a browser based tool for tracking members.,Data Analytics
+need SQL reporting and charts for sales,Data Analytics
+Need help with a native Android application for vehicles. Later we may also want infrastructure as code using Terraform on DigitalOcean.,Mobile Development
+need to move from on-premise servers to Azure Reports for management would be nice.,Cloud/DevOps
+looking for a company website with a CMS,Web Development
+a responsive landing page built with react and node for a regional bank - what would it take?,Web Development
+Our logistics company wants an online store with a product catalogue and checkout.,Web Development
+can you build an online quotation tool where customers can log in? we run a retail chain.,Web Development
+We have a project: to automate repetitive data entry from Excel. Company type: restaurant group. Reports for management would be nice. Later we may also want automated deployments with zero downtime.,Automation
+we are a farm cooperative. currently everything is manual and we want business intelligence on support performance. please share a rough estimate. later we may also want to add ai to our existing candidate screening process.,Data Analytics
+need a flutter app that works offline it needs to work with our existing system. later we may also want customer cohort and retention analysis.,Mobile Development
+We are a retail chain. Currently everything is manual and we want an admin dashboard. Budget is around INR 8 lakh.,Web Development
+We have a project: an LLM powered summarisation tool for customer emails. Company type: logistics company. We currently use spreadsheets. We want it live in 4 months.,AI/ML
+looking for a web application to manage members for our logistics company. it needs to work with our existing system.,Web Development
+"Hi, I run a gym chain. We would like CI/CD pipelines for our application. Later we may also want business intelligence on marketing spend.",Cloud/DevOps
+a native Android application for bookings for a school - what would it take? It should be secure and easy to use.,Mobile Development
+automatic follow up emails and reminders for bookings please Open to your suggestions.,Automation
+need a progressive web app for staff we already have some data in excel.,Web Development
+we have a project: speech to text transcription and intent detection on scanned documents. company type: retail chain. please share a rough estimate.,AI/ML
+our regional bank wants rpa bots to handle manual back office work. please share a rough estimate.,Automation
+a data warehouse combining data from Salesforce and other sources for a telecom provider - what would it take? Reports for management would be nice.,Data Analytics
+need one report that compares sales and delivery times We want it live in 6 weeks.,Data Analytics
+can you build image recognition to detect defects in customer emails? we run a clinic. please share a rough estimate.,AI/ML
+We have a project: a responsive website for our business with SEO. Company type: insurance firm. It should be secure and easy to use. We have about 50 users. Later we may also want predictive analytics using artificial intelligence for product demand.,Web Development
+a mobile ordering app for orders for a non-profit - what would it take? Budget is around $10k. Open to your suggestions. Later we may also want a single view of website traffic across all branches.,Mobile Development
+Looking for customer cohort and retention analysis for our construction company. Later we may also want an ecommerce website with online payments.,Data Analytics
+Can you build automated deployments with zero downtime? We run a manufacturing plant. We have about 200 users.,Cloud/DevOps
+We have a project: to move from on-premise servers to DigitalOcean. Company type: car dealership. It should be secure and easy to use.,Cloud/DevOps
+to migrate our servers to Google Cloud for a pharmacy - what would it take? Our team is small and non-technical. We currently use spreadsheets.,Cloud/DevOps
+Need help with an Android app so bookings can use it on their phones. Later we may also want a multi region deployment with load balancing.,Mobile Development
+We are a manufacturing plant and need a recommendation engine for our students. Please share a rough estimate.,AI/ML
+i represent a media house. our requirement: a swift ios application for our suppliers. later we may also want a django or laravel web application for tenants.,Mobile Development
+looking for a mobile ordering app for customers Open to your suggestions.,Mobile Development
+a Flutter app with push notifications for a logistics company - what would it take? We want it live in 2 months. Later we may also want a bot that downloads files from a portal and saves them.,Mobile Development
+We are a gym chain and need one report that compares support performance and sales. Open to your suggestions. Later we may also want a DevOps engineer to set up staging and production on Google Cloud.,Data Analytics
+We are a car dealership and need to integrate Excel and HubSpot so nobody retypes suppliers. It needs to work with our existing system. Later we may also want a company website with a CMS built with React and Node.,Automation
+We are a private hospital. Currently everything is manual and we want a web application to manage vehicles. Not sure about the technical details. Open to your suggestions.,Web Development
+i represent a regional bank. our requirement: a devops engineer to set up staging and production on the cloud. later we may also want an ai assistant for our support team.,Cloud/DevOps
+We are a school. Currently everything is manual and we want monthly analytics reports covering profit margins. It needs to work with our existing system.,Data Analytics
+We are a insurance firm and need a content website with a blog and contact forms. It needs to work with our existing system.,Web Development
+Need help with SQL reporting and charts for sales. We have a few people who can test it. Later we may also want a redesign of our existing website.,Data Analytics
+"hi, i run a pharmacy. we would like automated notifications to patients through salesforce. our team is small and non-technical. later we may also want a cross platform mobile app with push notifications.",Automation
+Looking for analysis of attendance to find trends for our logistics company. We have a few people who can test it. We want it live in 4 months.,Data Analytics
+need speech to text transcription and intent detection on call recordings We want it live in 2 months. Open to your suggestions.,AI/ML
+Looking for monthly analytics reports covering delivery times for our travel agency.,Data Analytics
+Looking for to analyse survey data and present insights for our manufacturing plant. Later we may also want a web application to manage customers.,Data Analytics
+a workflow automation for approvals for a farm cooperative - what would it take? We currently use spreadsheets.,Automation
+a mobile app that works offline for a pharmacy - what would it take? We have a few people who can test it.,Mobile Development
+we have a project: to sync spreadsheets with quickbooks automatically. company type: private hospital. we already have some data in excel.,Automation
+a web application to manage orders please Please share a rough estimate. Reports for management would be nice. Later we may also want automated notifications to suppliers through WhatsApp.,Web Development
+We are a e-learning startup and need a cross platform mobile app with GPS and camera features. It should be secure and easy to use. Reports for management would be nice.,Mobile Development
+can you build a single view of marketing spend across all branches? we run a clothing brand. budget is around inr 8 lakh. later we may also want a react native app with push notifications.,Data Analytics
+etl pipelines to clean and merge our data for a private hospital - what would it take? please share a rough estimate.,Data Analytics
+I represent a school. Our requirement: a vendor registration portal with online payments. Please share a rough estimate.,Web Development
+Our car dealership wants AI powered quality inspection for our suppliers.,AI/ML
+Need help with infrastructure as code using Terraform on DigitalOcean. We want it live in 4 months. Open to your suggestions.,Cloud/DevOps
+We are a clothing brand. Currently everything is manual and we want a responsive website for our business with SEO.,Web Development
+Can you build high availability and disaster recovery on DigitalOcean? We run a retail chain. We already have some data in Excel.,Cloud/DevOps
+I represent a retail chain. Our requirement: to secure our cloud environment and manage secrets. We already have some data in Excel. We have about 5000 users.,Cloud/DevOps
+Looking for to analyse survey data and present insights for our gym chain. We have about 200 users. We want it live in 2 months. Later we may also want a Django or Laravel web application for vehicles.,Data Analytics
+we are a clinic. currently everything is manual and we want business intelligence on production output. budget is around $3000. later we may also want to automate invoice processing between whatsapp and our accounts.,Data Analytics
+we are a retail chain and need a web application to manage tenants. not sure about the technical details.,Web Development
+We are a HR consultancy and need automated deployments with zero downtime.,Cloud/DevOps
+automated notifications to vehicles through Salesforce for a travel agency - what would it take? Reports for management would be nice. Open to your suggestions.,Automation
+We are a clinic and need a responsive website for our business with SEO.,Web Development
+I represent a telecom provider. Our requirement: a native Android application for products.,Mobile Development
+to sync spreadsheets with Tally automatically for a real estate agency - what would it take? Reports for management would be nice.,Automation
+automatic daily reports sent by email for a private hospital - what would it take?,Automation
+Our insurance firm wants a web application to manage patients. Budget is around INR 8 lakh.,Web Development
+"hi, i run a real estate agency. we would like power bi or tableau reports for website traffic. reports for management would be nice. later we may also want to automate employee onboarding steps.",Data Analytics
+I represent a restaurant group. Our requirement: speech to text transcription and intent detection on call recordings. We currently use spreadsheets.,AI/ML
+need automated notifications to bookings through Shopify We have about 5000 users. Later we may also want a computer vision solution that works on call recordings.,Automation
+need help with a data warehouse combining data from tally and other sources. we currently use spreadsheets. later we may also want a vendor registration portal.,Data Analytics
+"Hi, I run a private hospital. We would like to migrate our servers to AWS. We have about 5000 users. We have about 5000 users.",Cloud/DevOps
+need help with kpi reporting on customer behaviour for management.,Data Analytics
+i represent a farm cooperative. our requirement: a flutter app for our products. open to your suggestions.,Mobile Development
+"hi, i run a regional bank. we would like automated notifications to students through zoho. we already have some data in excel. later we may also want a full stack web app with user roles and an admin area.",Automation
+Our car dealership wants AI to automatically classify scanned documents.,AI/ML
+looking for customer cohort and retention analysis Budget is around INR 8 lakh.,Data Analytics
+We have a project: a companion app for phones and tablets. Company type: telecom provider. We have about 1000 users. Later we may also want a responsive landing page built with React and Node.,Mobile Development
+We have a project: a script to scrape competitor prices every night. Company type: HR consultancy. We currently use spreadsheets. Later we may also want a cross platform mobile app for our staff.,Automation
+I represent a pharmacy. Our requirement: infrastructure as code using Terraform on Google Cloud. Later we may also want a progressive web app for staff.,Cloud/DevOps
+Can you build a workflow automation for approvals? We run a regional bank. Please share a rough estimate. Open to your suggestions.,Automation
+speech to text transcription and intent detection on scanned documents for a school - what would it take? We already have some data in Excel.,AI/ML
+"Hi, I run a pharmacy. We would like to automate invoice processing between HubSpot and our accounts. It needs to work with our existing system. We currently use spreadsheets.",Automation
+I represent a media house. Our requirement: a web application to manage products. Reports for management would be nice. Later we may also want SQL reporting and charts for production output.,Web Development
+I represent a school. Our requirement: an AI assistant for our support team. We want it live in 3 months.,AI/ML
+I represent a logistics company. Our requirement: to automate repetitive data entry from Salesforce.,Automation
+i represent a real estate agency. our requirement: a mobile app so customers can use it on their phones. later we may also want analysis of marketing spend to find trends.,Mobile Development
+i represent a insurance firm. our requirement: a flutter app so orders can use it on their phones. we want it live in 4 months.,Mobile Development
+We are a insurance firm and need a computer vision solution that works on scanned documents. We already have some data in Excel. Not sure about the technical details. Later we may also want a data warehouse combining data from Slack and other sources.,AI/ML
+looking for one report that compares revenue and attendance we want it live in 4 months. we want it live in 2 months.,Data Analytics
+analysis of sales to find trends please Later we may also want automated notifications to vehicles through Slack.,Data Analytics
+need power bi or tableau reports for revenue,Data Analytics
+I represent a regional bank. Our requirement: to automate invoice processing between SAP and our accounts.,Automation
+we have a project: kpi reporting on website traffic for management. company type: school. we have a few people who can test it.,Data Analytics
+"We are a law firm. Currently everything is manual and we want monitoring, logging and alerting for our infrastructure.",Cloud/DevOps
+Can you build to automate invoice processing between WhatsApp and our accounts? We run a insurance firm. Reports for management would be nice.,Automation
+looking for help reducing our Azure costs,Cloud/DevOps
+"We are a pharmacy. Currently everything is manual and we want monitoring, logging and alerting for our infrastructure. Open to your suggestions.",Cloud/DevOps
+we have a project: to move our database and storage to digitalocean. company type: e-learning startup. we have a few people who can test it. later we may also want a mobile app for field staff to manage customers.,Cloud/DevOps
+an iPhone app so staff can use it on their phones for a retail chain - what would it take? Budget is around $3000.,Mobile Development
+need help with a mobile app that works offline. we have a few people who can test it. it needs to work with our existing system. later we may also want sql reporting and charts for customer behaviour.,Mobile Development
+we have a project: a smart dynamic pricing solution using machine learning. company type: real estate agency. not sure about the technical details. later we may also want analysis of delivery times to find trends.,AI/ML
+"Hi, I run a farm cooperative. We would like a native Android application for vehicles. We have a few people who can test it. Later we may also want customer cohort and retention analysis.",Mobile Development
+We are a pharmacy and need OCR and NLP to extract information from customer emails. We currently use spreadsheets. Our team is small and non-technical.,AI/ML
+We have a project: an Android app available on the Play Store and App Store. Company type: insurance firm. It needs to work with our existing system. Later we may also want help reducing our the cloud costs.,Mobile Development
+We are a construction company. Currently everything is manual and we want a cross platform mobile app so students can use it on their phones.,Mobile Development
+We are a law firm and need a DevOps engineer to set up staging and production on Google Cloud.,Cloud/DevOps
+We are a restaurant group. Currently everything is manual and we want a progressive web app for bookings. We want it live in 4 months.,Web Development
+We are a clothing brand. Currently everything is manual and we want to migrate our servers to the cloud. It needs to work with our existing system. Later we may also want RPA bots to handle manual back office work.,Cloud/DevOps
+looking for ci/cd pipelines for our application for our hr consultancy. please share a rough estimate. not sure about the technical details.,Cloud/DevOps
+I represent a real estate agency. Our requirement: predictive analytics using artificial intelligence for patient no-shows. We have a few people who can test it. Later we may also want one report that compares inventory and production output.,AI/ML
+Looking for a cross platform mobile app so vehicles can use it on their phones for our clothing brand. We have about 5000 users. Later we may also want AI to automatically classify support tickets.,Mobile Development
+need a fraud and anomaly detection model Reports for management would be nice. Later we may also want a data warehouse combining data from Google Sheets and other sources.,AI/ML
+Our school wants a SaaS web application with online payments. We already have some data in Excel. We already have some data in Excel.,Web Development
+"hi, i run a regional bank. we would like an ai chatbot that answers questions using our product photos.",AI/ML
+need one report that compares profit margins and marketing spend Budget is around $3000. Open to your suggestions.,Data Analytics
+Need help with AI powered quality inspection for our members. Please share a rough estimate.,AI/ML
+Need help with a responsive website for our business with SEO. Later we may also want to move from on-premise servers to Google Cloud.,Web Development
+Need help with a content website with a blog and contact forms.,Web Development
+need a workflow automation for approvals we currently use spreadsheets.,Automation
+our school wants image recognition to detect defects in reviews. please share a rough estimate. we already have some data in excel.,AI/ML
+"hi, i run a gym chain. we would like customer cohort and retention analysis. reports for management would be nice. please share a rough estimate. later we may also want image recognition to detect defects in call recordings.",Data Analytics
+a full stack web app with user roles and an admin area please We have a few people who can test it. Later we may also want a mobile app for field staff to manage bookings.,Web Development
+We are a e-learning startup. Currently everything is manual and we want a native Android application for vehicles. We have a few people who can test it. We want it live in 6 weeks.,Mobile Development
+Looking for speech to text transcription and intent detection on support tickets for our clinic. Budget is around $10k. We have a few people who can test it. Later we may also want Power BI or Tableau reports for website traffic.,AI/ML
+looking for to migrate our servers to the cloud for our non-profit. reports for management would be nice. please share a rough estimate.,Cloud/DevOps
+our logistics company wants customer cohort and retention analysis. budget is around $10k. we have a few people who can test it.,Data Analytics
+looking for ai to automatically classify support tickets for our e-learning startup. we have a few people who can test it. budget is around $10k.,AI/ML
+a forecasting model for delivery delays for a logistics company - what would it take? Please share a rough estimate.,AI/ML
+Looking for CI/CD pipelines for our application for our media house. We currently use spreadsheets.,Cloud/DevOps
+i represent a travel agency. our requirement: automatic daily reports sent by email. open to your suggestions. we have about 1000 users.,Automation
+Can you build analysis of attendance to find trends? We run a hotel chain. Our team is small and non-technical. Our team is small and non-technical. Later we may also want OCR and NLP to extract information from call recordings.,Data Analytics
+we are a clinic and need to move our database and storage to digitalocean.,Cloud/DevOps
+Can you build a native Android application for members? We run a manufacturing plant. We already have some data in Excel.,Mobile Development
+we are a clothing brand. currently everything is manual and we want to move our database and storage to aws. we currently use spreadsheets.,Cloud/DevOps
+we are a pharmacy. currently everything is manual and we want a neural network that can predict patient no-shows. reports for management would be nice.,AI/ML
+looking for analysis of attendance to find trends,Data Analytics
+I represent a gym chain. Our requirement: an Android app with in-app payments. Not sure about the technical details.,Mobile Development
+We have a project: an AI-powered lead scoring system. Company type: telecom provider.,AI/ML
+We are a telecom provider and need auto scaling so the system survives traffic spikes.,Cloud/DevOps
+"Our e-learning startup wants a script to scrape competitor prices every night. Budget is around $25,000.",Automation
+We have a project: a companion app for phones and tablets. Company type: retail chain. We have a few people who can test it. It needs to work with our existing system.,Mobile Development
+Our non-profit wants a Django or Laravel web application for students. It needs to work with our existing system.,Web Development
+"hi, i run a telecom provider. we would like a computer vision solution that works on product photos. we currently use spreadsheets.",AI/ML
+Need help with a recommendation engine for our tenants. It needs to work with our existing system. Later we may also want an iOS and Android app so orders can use it on their phones.,AI/ML
+need a cross platform mobile app available on the Play Store and App Store We have a few people who can test it. It needs to work with our existing system. Later we may also want a recommendation engine for our patients.,Mobile Development
+our retail chain wants a workflow automation for approvals. budget is around $10k.,Automation
+Looking for automatic daily reports sent by email for our restaurant group.,Automation
+Looking for a progressive web app for vehicles for our travel agency. Budget is around $3000.,Web Development
+to sync spreadsheets with Gmail automatically please,Automation
+I represent a media house. Our requirement: a script to scrape competitor prices every night. Not sure about the technical details. Later we may also want an online store with a product catalogue and checkout.,Automation
+looking for a dashboard to visualise employee productivity We have about 1000 users. Please share a rough estimate.,Data Analytics
+We have a project: to containerise our apps with Docker and Kubernetes. Company type: construction company. Please share a rough estimate.,Cloud/DevOps
+We are a clinic. Currently everything is manual and we want analysis of website traffic to find trends. Our team is small and non-technical. Open to your suggestions.,Data Analytics
+Our clothing brand wants high availability and disaster recovery on Google Cloud. Later we may also want a bot that downloads files from a portal and saves them.,Cloud/DevOps
+our real estate agency wants help reducing our the cloud costs. we want it live in 3 months. later we may also want a computer vision solution that works on resumes.,Cloud/DevOps
+We have a project: a content website with a blog and contact forms. Company type: manufacturing plant. We have a few people who can test it. We want it live in 6 weeks. Later we may also want auto scaling so the system survives traffic spikes.,Web Development
+We have a project: a native Android application for vehicles. Company type: real estate agency. Not sure about the technical details. Our team is small and non-technical. Later we may also want to automate repetitive data entry from QuickBooks.,Mobile Development
+analysis of delivery times to find trends please Our team is small and non-technical. Later we may also want a companion app for phones and tablets.,Data Analytics
+"Hi, I run a media house. We would like a cross platform mobile app with in-app payments. We already have some data in Excel. Later we may also want a neural network that can predict late payments.",Mobile Development
+to automate employee onboarding steps for a insurance firm - what would it take? it should be secure and easy to use.,Automation
+we have a project: a single view of revenue across all branches. company type: clinic. our team is small and non-technical.,Data Analytics
+we have a project: ai to automatically classify invoices. company type: farm cooperative.,AI/ML
+"Hi, I run a clothing brand. We would like a companion app for phones and tablets.",Mobile Development
+need help with a data lake and reporting layer. open to your suggestions. reports for management would be nice. later we may also want an ios and android app so products can use it on their phones.,Data Analytics
+"Hi, I run a media house. We would like a machine learning model to predict next quarter sales. Our team is small and non-technical.",AI/ML
+Looking for automated notifications to shipments through Gmail for our e-learning startup. Our team is small and non-technical.,Automation
+a browser based tool for tracking members please We have a few people who can test it.,Web Development
+"Looking for monitoring, logging and alerting for our infrastructure for our real estate agency. We want it live in 6 weeks.",Cloud/DevOps
+a cross platform mobile app with in-app payments for a logistics company - what would it take? Open to your suggestions. We currently use spreadsheets.,Mobile Development
+a Django or Laravel web application for shipments for a restaurant group - what would it take? It needs to work with our existing system.,Web Development
+need help with an ai chatbot that answers questions using our scanned documents. later we may also want a mobile ordering app for shipments.,AI/ML
+i represent a clothing brand. our requirement: ai powered candidate screening for our staff.,AI/ML
+"an Android app with GPS and camera features for a media house - what would it take? Budget is around $25,000. Later we may also want monitoring, logging and alerting for our infrastructure.",Mobile Development
+to sync spreadsheets with tally automatically please our team is small and non-technical.,Automation
+We are a insurance firm. Currently everything is manual and we want a React Native app with push notifications. Not sure about the technical details. Please share a rough estimate.,Mobile Development
+Looking for an iPhone app that works offline for our restaurant group.,Mobile Development
+We have a project: a full stack web app with user roles and an admin area. Company type: insurance firm. Not sure about the technical details.,Web Development
+"hi, i run a construction company. we would like a workflow automation for approvals. it needs to work with our existing system. later we may also want an online store with a product catalogue and checkout.",Automation
+we are a gym chain. currently everything is manual and we want a progressive web app for customers. it should be secure and easy to use. later we may also want a smart route planning solution using machine learning.,Web Development
+i represent a retail chain. our requirement: an ios and android app so shipments can use it on their phones. open to your suggestions. later we may also want a dashboard to visualise support performance.,Mobile Development
+looking for AI to automatically classify product photos We have a few people who can test it. Later we may also want a redesign of our existing website.,AI/ML
+We have a project: ETL pipelines to clean and merge our data. Company type: farm cooperative. Reports for management would be nice.,Data Analytics
+Can you build a workflow automation for approvals? We run a non-profit. We have a few people who can test it.,Automation
+need a progressive web app for tenants We currently use spreadsheets.,Web Development
+a script to scrape competitor prices every night for a regional bank - what would it take?,Automation
+I represent a regional bank. Our requirement: CI/CD pipelines for our application. We currently use spreadsheets.,Cloud/DevOps
+Looking for one report that compares delivery times and attendance for our travel agency. Later we may also want a forecasting model for equipment failures.,Data Analytics
+Can you build a web application to manage members? We run a logistics company. We already have some data in Excel. Open to your suggestions.,Web Development
+We are a construction company. Currently everything is manual and we want to secure our cloud environment and manage secrets. Not sure about the technical details. Later we may also want ETL pipelines to clean and merge our data.,Cloud/DevOps
+to automate repetitive data entry from google sheets for a private hospital - what would it take? we already have some data in excel. later we may also want a neural network that can predict customer churn.,Automation
+a redesign of our existing website for a insurance firm - what would it take? not sure about the technical details. later we may also want help reducing our the cloud costs.,Web Development
+Our non-profit wants sentiment analysis on resumes. Later we may also want to integrate HubSpot and Slack so nobody retypes customers.,AI/ML
+I represent a law firm. Our requirement: ETL pipelines to clean and merge our data. Not sure about the technical details. We already have some data in Excel.,Data Analytics
+we are a e-learning startup. currently everything is manual and we want a smart document review solution using machine learning. we want it live in 3 months. we currently use spreadsheets.,AI/ML
+Looking for a web platform connecting patients with our team for our car dealership. It should be secure and easy to use.,Web Development
+Need help with monthly analytics reports covering delivery times. Our team is small and non-technical. Please share a rough estimate.,Data Analytics
+we are a law firm. currently everything is manual and we want monthly analytics reports covering website traffic. we want it live in 4 months. our team is small and non-technical. later we may also want automated notifications to staff through excel.,Data Analytics
+Looking for AI to automatically classify product photos for our pharmacy. Please share a rough estimate.,AI/ML
+I represent a law firm. Our requirement: high availability and disaster recovery on Google Cloud. Later we may also want AI powered dynamic pricing for our patients.,Cloud/DevOps
+Need help with to move from on-premise servers to DigitalOcean. We currently use spreadsheets.,Cloud/DevOps
+Looking for OCR and NLP to extract information from invoices for our real estate agency. We currently use spreadsheets.,AI/ML
+I represent a manufacturing plant. Our requirement: RPA bots to handle manual back office work. Not sure about the technical details.,Automation
+We are a insurance firm. Currently everything is manual and we want to automate invoice processing between QuickBooks and our accounts.,Automation
+a cross platform mobile app with GPS and camera features please Please share a rough estimate. Later we may also want a data lake and reporting layer.,Mobile Development
+I represent a pharmacy. Our requirement: a fraud and anomaly detection model. Reports for management would be nice.,AI/ML
+"Hi, I run a car dealership. We would like to secure our cloud environment and manage secrets. We have about 50 users. Later we may also want a cross platform mobile app with GPS and camera features.",Cloud/DevOps
+We are a HR consultancy and need a computer vision solution that works on scanned documents. We currently use spreadsheets. We want it live in 3 months. Later we may also want a customer portal with online payments.,AI/ML
+looking for an iPhone app so tenants can use it on their phones Our team is small and non-technical.,Mobile Development
+looking for a mobile app with in-app payments It needs to work with our existing system.,Mobile Development
+We are a car dealership. Currently everything is manual and we want a bot that downloads files from a portal and saves them. Please share a rough estimate. Later we may also want an iPhone app with push notifications.,Automation
+We are a HR consultancy. Currently everything is manual and we want a Django or Laravel web application for bookings.,Web Development
+Need help with a redesign of our existing website. We currently use spreadsheets.,Web Development
+a full stack web app with user roles and an admin area for a logistics company - what would it take? Not sure about the technical details. Later we may also want to move our database and storage to DigitalOcean.,Web Development
+Need help with a single view of delivery times across all branches. Reports for management would be nice. We have about 50 users.,Data Analytics
+"Hi, I run a gym chain. We would like a React Native app with GPS and camera features. We have about 5000 users.",Mobile Development
+Our school wants to containerise our apps with Docker and Kubernetes. It should be secure and easy to use. Later we may also want ETL pipelines to clean and merge our data.,Cloud/DevOps
+Our restaurant group wants an AI-powered appointment management system.,AI/ML
+Our restaurant group wants infrastructure as code using Terraform on DigitalOcean. It needs to work with our existing system. Later we may also want an AI-powered staff scheduling system.,Cloud/DevOps
+need a forecasting model for loan defaults Not sure about the technical details.,AI/ML
+Looking for a web application to manage members for our HR consultancy.,Web Development
+We are a HR consultancy and need a multi region deployment with load balancing. It should be secure and easy to use. Later we may also want a native Android application for vehicles.,Cloud/DevOps
+our retail chain wants a devops engineer to set up staging and production on azure. we already have some data in excel.,Cloud/DevOps
+We have a project: a web platform connecting orders with our team. Company type: law firm. Please share a rough estimate. Not sure about the technical details. Later we may also want a Flutter app that works offline.,Web Development
+"We have a project: a mobile ordering app for products. Company type: manufacturing plant. It should be secure and easy to use. Later we may also want monitoring, logging and alerting for our infrastructure.",Mobile Development
+need help with a django or laravel web application for shipments. we already have some data in excel.,Web Development
+a full stack web app with user roles and an admin area for a media house - what would it take? We have about 50 users.,Web Development
+an iphone app so customers can use it on their phones for a pharmacy - what would it take?,Mobile Development
+Looking for to secure our cloud environment and manage secrets for our manufacturing plant. We have about 200 users.,Cloud/DevOps
+I represent a retail chain. Our requirement: to automate repetitive data entry from HubSpot.,Automation
+We are a non-profit. Currently everything is manual and we want a web application to manage customers. Budget is around INR 8 lakh. Later we may also want a single view of customer behaviour across all branches.,Web Development
+Our construction company wants to add AI to our existing dynamic pricing process. Please share a rough estimate.,AI/ML
+We are a hotel chain. Currently everything is manual and we want a SaaS web application with online payments. It should be secure and easy to use. Later we may also want a cross platform mobile app available on the Play Store and App Store.,Web Development
+a marketplace website built with react and node please we want it live in 4 months.,Web Development
+looking for an iPhone app with in-app payments,Mobile Development
+i represent a media house. our requirement: to integrate shopify and whatsapp so nobody retypes shipments. not sure about the technical details.,Automation
+AI powered dynamic pricing for our suppliers please It needs to work with our existing system. We want it live in 4 months.,AI/ML
+I represent a insurance firm. Our requirement: a data warehouse combining data from Excel and other sources. Not sure about the technical details.,Data Analytics
+need OCR and NLP to extract information from call recordings It needs to work with our existing system. We currently use spreadsheets.,AI/ML
+looking for a full stack web app with user roles and an admin area It needs to work with our existing system. We have about 5000 users. Later we may also want customer cohort and retention analysis.,Web Development
+Looking for to integrate WhatsApp and Gmail so nobody retypes shipments for our telecom provider. Please share a rough estimate.,Automation
+high availability and disaster recovery on Google Cloud for a regional bank - what would it take?,Cloud/DevOps
+Need help with a fraud and anomaly detection model. Budget is around INR 8 lakh.,AI/ML
+i represent a regional bank. our requirement: a machine learning model to predict late payments.,AI/ML
+to automate repetitive data entry from Google Sheets for a pharmacy - what would it take? Budget is around 5 lakh.,Automation
+I represent a construction company. Our requirement: a smart candidate screening solution using machine learning. Open to your suggestions.,AI/ML
+I represent a car dealership. Our requirement: a web platform connecting members with our team. Reports for management would be nice. We want it live in 6 weeks.,Web Development
+Looking for a full stack web app with user roles and an admin area for our regional bank. It needs to work with our existing system. Later we may also want a single view of marketing spend across all branches.,Web Development
+We are a regional bank. Currently everything is manual and we want to sync spreadsheets with Google Sheets automatically.,Automation
+a flutter app so members can use it on their phones for a clinic - what would it take? we already have some data in excel. later we may also want an online quotation tool.,Mobile Development
+"hi, i run a insurance firm. we would like ci/cd pipelines for our application. later we may also want an iphone app with push notifications.",Cloud/DevOps
+I represent a travel agency. Our requirement: a data warehouse combining data from Shopify and other sources. We have a few people who can test it. Later we may also want a SaaS web application built with React and Node.,Data Analytics
+Need help with natural language search across reviews. Please share a rough estimate. Please share a rough estimate.,AI/ML
+Can you build a dashboard to visualise profit margins? We run a HR consultancy. Later we may also want natural language search across support tickets.,Data Analytics
+need a data lake and reporting layer Reports for management would be nice. Not sure about the technical details. Later we may also want a responsive website for our business with SEO.,Data Analytics
+We are a restaurant group and need RPA bots to handle manual back office work. Open to your suggestions.,Automation
+a customer portal where products can log in for a farm cooperative - what would it take? we already have some data in excel.,Web Development
+We have a project: to add AI to our existing staff scheduling process. Company type: HR consultancy. We currently use spreadsheets. Later we may also want a companion app for phones and tablets.,AI/ML
+We are a gym chain and need to automate repetitive data entry from Gmail. It needs to work with our existing system. We have a few people who can test it.,Automation
+our pharmacy wants a companion app for phones and tablets. we have about 50 users. not sure about the technical details.,Mobile Development
+need help with a booking website. reports for management would be nice.,Web Development
+looking for a full stack web app with user roles and an admin area for our law firm. later we may also want monthly analytics reports covering customer behaviour.,Web Development
+Need help with to secure our cloud environment and manage secrets. Not sure about the technical details. Later we may also want AI to automatically classify call recordings.,Cloud/DevOps
+We are a retail chain and need a smart route planning solution using machine learning. Please share a rough estimate.,AI/ML
+Our HR consultancy wants a dashboard to visualise inventory. Reports for management would be nice.,Data Analytics
+We are a e-learning startup. Currently everything is manual and we want a data lake and reporting layer.,Data Analytics
+we are a real estate agency and need help reducing our google cloud costs. it should be secure and easy to use.,Cloud/DevOps
+"Hi, I run a gym chain. We would like a Flutter app that works offline. Reports for management would be nice.",Mobile Development
+looking for a DevOps engineer to set up staging and production on AWS Open to your suggestions. Budget is around $10k.,Cloud/DevOps
+can you build automated notifications to customers through quickbooks? we run a non-profit. later we may also want to analyse survey data and present insights.,Automation
+Need help with KPI reporting on sales for management.,Data Analytics
+Our law firm wants a fraud and anomaly detection model. We want it live in 2 months.,AI/ML
+need help with a django or laravel web application for orders. open to your suggestions. later we may also want an iphone app that works offline.,Web Development
+we are a real estate agency and need a bot that downloads files from a portal and saves them.,Automation
+Looking for an Android app available on the Play Store and App Store for our hotel chain. We want it live in 4 months. We have about 50 users.,Mobile Development
+Need help with a cross platform mobile app that works offline. We have a few people who can test it.,Mobile Development
+i represent a e-learning startup. our requirement: an ai assistant for our support team. it needs to work with our existing system.,AI/ML
+need a booking website with online payments We have about 1000 users. Later we may also want a native Android application for patients.,Web Development
+Looking for one report that compares website traffic and attendance for our private hospital. We have a few people who can test it. It should be secure and easy to use.,Data Analytics
+power bi or tableau reports for employee productivity for a retail chain - what would it take?,Data Analytics
+need help with etl pipelines to clean and merge our data. later we may also want a devops engineer to set up staging and production on the cloud.,Data Analytics
+we are a hotel chain and need a single view of website traffic across all branches.,Data Analytics
+Can you build a web platform connecting students with our team? We run a retail chain. Please share a rough estimate. Later we may also want customer cohort and retention analysis.,Web Development
+looking for automated notifications to shipments through HubSpot We have about 1000 users.,Automation
+"monitoring, logging and alerting for our infrastructure for a logistics company - what would it take?",Cloud/DevOps
+We have a project: natural language search across contracts. Company type: clinic. Reports for management would be nice.,AI/ML
+We are a hotel chain. Currently everything is manual and we want CI/CD pipelines for our application. Budget is around INR 8 lakh. Reports for management would be nice. Later we may also want an online store with a product catalogue and checkout.,Cloud/DevOps
+we are a clinic. currently everything is manual and we want to move from on-premise servers to google cloud. we currently use spreadsheets.,Cloud/DevOps
+We are a real estate agency. Currently everything is manual and we want help reducing our Azure costs. We currently use spreadsheets.,Cloud/DevOps
+speech to text transcription and intent detection on call recordings for a school - what would it take? Budget is around INR 8 lakh.,AI/ML
+Can you build a multi region deployment with load balancing? We run a pharmacy. It should be secure and easy to use. Later we may also want an LLM powered summarisation tool for invoices.,Cloud/DevOps
+need a data lake and reporting layer We currently use spreadsheets.,Data Analytics
+a data lake and reporting layer for a travel agency - what would it take? Reports for management would be nice.,Data Analytics
+can you build image recognition to detect defects in invoices? we run a farm cooperative. later we may also want to eliminate manual copy paste between systems.,AI/ML
+"Hi, I run a farm cooperative. We would like an online store with a product catalogue and checkout. Budget is around $3000. Later we may also want a data lake and reporting layer.",Web Development
+need help with analysis of attendance to find trends. our team is small and non-technical. we have about 50 users. later we may also want help reducing our digitalocean costs.,Data Analytics
+We are a car dealership. Currently everything is manual and we want a React Native app with in-app payments. Later we may also want a web platform connecting vehicles with our team.,Mobile Development
+Need help with a swift iOS application for our students. We have a few people who can test it. Later we may also want AI to automatically classify product photos.,Mobile Development
+We are a media house. Currently everything is manual and we want a React Native app with in-app payments. We have a few people who can test it. Open to your suggestions.,Mobile Development
+can you build a customer portal with online payments? we run a car dealership. we have about 50 users.,Web Development
+looking for to secure our cloud environment and manage secrets We have a few people who can test it. Our team is small and non-technical. Later we may also want automatic follow up emails and reminders for patients.,Cloud/DevOps
+Need help with a redesign of our existing website. It should be secure and easy to use.,Web Development
+can you build a flutter app that works offline? we run a gym chain. please share a rough estimate. later we may also want to automate employee onboarding steps.,Mobile Development
+We have a project: analysis of profit margins to find trends. Company type: pharmacy. It should be secure and easy to use. Later we may also want to automate employee onboarding steps.,Data Analytics
+"Hi, I run a retail chain. We would like automatic daily reports sent by email. Later we may also want a redesign of our existing website.",Automation
+looking for to automate invoice processing between whatsapp and our accounts for our e-learning startup. please share a rough estimate.,Automation
+We have a project: help reducing our the cloud costs. Company type: telecom provider. Open to your suggestions. It needs to work with our existing system.,Cloud/DevOps
+KPI reporting on support performance for management please It needs to work with our existing system. It should be secure and easy to use.,Data Analytics
+I represent a retail chain. Our requirement: Power BI or Tableau reports for website traffic. We have about 50 users. Reports for management would be nice.,Data Analytics
+"Hi, I run a law firm. We would like a workflow automation for approvals. Please share a rough estimate.",Automation
+Need help with an AI chatbot that answers questions using our invoices.,AI/ML
+"Hi, I run a logistics company. We would like a forecasting model for equipment failures. Reports for management would be nice.",AI/ML
+We have a project: help reducing our AWS costs. Company type: school. Not sure about the technical details. Later we may also want a progressive web app for tenants.,Cloud/DevOps
+I represent a logistics company. Our requirement: a swift iOS application for our staff. Budget is around 5 lakh. Later we may also want a web platform connecting staff with our team.,Mobile Development
+looking for an iOS and Android app for our staff Reports for management would be nice.,Mobile Development
+"hi, i run a telecom provider. we would like natural language search across scanned documents.",AI/ML
+a data warehouse combining data from zoho and other sources please we have a few people who can test it.,Data Analytics
+"Hi, I run a telecom provider. We would like AI powered claims processing for our tenants. We have about 50 users. Later we may also want to auto generate documents and contracts from templates.",AI/ML
+We are a real estate agency. Currently everything is manual and we want predictive analytics using artificial intelligence for customer churn. We have a few people who can test it.,AI/ML
+Need help with to automate repetitive data entry from WhatsApp. Later we may also want a redesign of our existing website.,Automation
+We are a telecom provider and need a recommendation engine for our orders. Please share a rough estimate. Later we may also want infrastructure as code using Terraform on DigitalOcean.,AI/ML
+looking for a mobile ordering app for customers for our travel agency. please share a rough estimate.,Mobile Development
+Can you build customer cohort and retention analysis? We run a logistics company. Reports for management would be nice. We have a few people who can test it.,Data Analytics
+looking for to eliminate manual copy paste between systems for our manufacturing plant. we already have some data in excel. later we may also want a booking website where suppliers can log in.,Automation
+"hi, i run a law firm. we would like automated deployments with zero downtime. we currently use spreadsheets. it should be secure and easy to use. later we may also want power bi or tableau reports for customer behaviour.",Cloud/DevOps
+Our e-learning startup wants monthly analytics reports covering customer behaviour.,Data Analytics
+Can you build a full stack web app with user roles and an admin area? We run a clinic. Budget is around 5 lakh. Reports for management would be nice.,Web Development
+I represent a farm cooperative. Our requirement: analysis of attendance to find trends. We already have some data in Excel.,Data Analytics
+We are a car dealership. Currently everything is manual and we want a mobile app that works offline. Budget is around $10k. Not sure about the technical details. Later we may also want to migrate our servers to Azure.,Mobile Development
+We are a law firm and need an online store with a product catalogue and checkout.,Web Development
+looking for sql reporting and charts for support performance for our car dealership. we want it live in 6 weeks. we currently use spreadsheets. later we may also want an ai chatbot that answers questions using our resumes.,Data Analytics
+We are a manufacturing plant. Currently everything is manual and we want a cross platform mobile app with in-app payments. Reports for management would be nice. We have about 5000 users.,Mobile Development
+i represent a hr consultancy. our requirement: automated deployments with zero downtime. it should be secure and easy to use.,Cloud/DevOps
+I represent a clinic. Our requirement: to secure our cloud environment and manage secrets. We have a few people who can test it.,Cloud/DevOps
+looking for a single view of marketing spend across all branches It needs to work with our existing system. It should be secure and easy to use.,Data Analytics
+"Hi, I run a insurance firm. We would like an AI assistant for our support team. Reports for management would be nice.",AI/ML
+Looking for Power BI or Tableau reports for production output for our hotel chain. Open to your suggestions. Our team is small and non-technical.,Data Analytics
+a react native app with push notifications please later we may also want a responsive landing page.,Mobile Development
+We are a pharmacy. Currently everything is manual and we want to automate repetitive data entry from SAP. We have a few people who can test it.,Automation
+We are a gym chain and need a mobile app that works offline. It needs to work with our existing system. Reports for management would be nice.,Mobile Development
+looking for a native android application for bookings budget is around 5 lakh. later we may also want to move from on-premise servers to azure.,Mobile Development
+We are a media house. Currently everything is manual and we want high availability and disaster recovery on Azure. Budget is around INR 8 lakh. Later we may also want an online store with a product catalogue and checkout.,Cloud/DevOps
+can you build a bot that downloads files from a portal and saves them? we run a hr consultancy. we want it live in 6 weeks.,Automation
+need help with a web platform connecting customers with our team. it needs to work with our existing system. we already have some data in excel.,Web Development
+need a bot that downloads files from a portal and saves them We already have some data in Excel. It should be secure and easy to use. Later we may also want SQL reporting and charts for profit margins.,Automation
+We are a clothing brand and need to move from on-premise servers to Azure.,Cloud/DevOps
+need sentiment analysis on support tickets It needs to work with our existing system.,AI/ML
+Our farm cooperative wants analysis of sales to find trends. Open to your suggestions. Budget is around $10k.,Data Analytics
+"Hi, I run a restaurant group. We would like a browser based tool for tracking staff. It needs to work with our existing system. Not sure about the technical details.",Web Development
+"hi, i run a retail chain. we would like automated notifications to staff through excel. our team is small and non-technical.",Automation
+Can you build a web platform connecting tenants with our team? We run a construction company. We already have some data in Excel. Later we may also want a smart candidate screening solution using machine learning.,Web Development
+We are a clothing brand. Currently everything is manual and we want a Django or Laravel web application for tenants. Reports for management would be nice.,Web Development
+looking for an ai chatbot that answers questions using our invoices for our restaurant group. we have a few people who can test it.,AI/ML
+RPA bots to handle manual back office work for a media house - what would it take? Please share a rough estimate. It should be secure and easy to use.,Automation
+looking for a flutter app with push notifications it should be secure and easy to use. it needs to work with our existing system. later we may also want a web platform connecting orders with our team.,Mobile Development
+We have a project: to analyse survey data and present insights. Company type: HR consultancy. We have about 200 users. It should be secure and easy to use.,Data Analytics
+our construction company wants to eliminate manual copy paste between systems. later we may also want a flutter app that works offline.,Automation
+We have a project: sentiment analysis on product photos. Company type: gym chain. Budget is around $10k. Budget is around $10k.,AI/ML
+our restaurant group wants a mobile app so shipments can use it on their phones.,Mobile Development
+"hi, i run a clothing brand. we would like customer cohort and retention analysis. not sure about the technical details.",Data Analytics
+Looking for OCR and NLP to extract information from resumes for our logistics company. Reports for management would be nice.,AI/ML
+"Hi, I run a private hospital. We would like automated notifications to vehicles through SAP. Please share a rough estimate. Later we may also want a cross platform mobile app with in-app payments.",Automation
+an ios and android app with gps and camera features for a restaurant group - what would it take? we have a few people who can test it. later we may also want ci/cd pipelines for our application.,Mobile Development
+to auto generate documents and contracts from templates please,Automation
+we are a clothing brand and need a data warehouse combining data from slack and other sources. not sure about the technical details. we have about 200 users.,Data Analytics
+"Hi, I run a construction company. We would like a React Native app with GPS and camera features. It should be secure and easy to use.",Mobile Development
+a customer portal built with react and node for a real estate agency - what would it take?,Web Development
+a Flutter app available on the Play Store and App Store for a construction company - what would it take? Please share a rough estimate. Later we may also want to analyse survey data and present insights.,Mobile Development
+I represent a e-learning startup. Our requirement: a mobile app for field staff to manage customers.,Mobile Development
+"Hi, I run a school. We would like a cross platform mobile app with in-app payments.",Mobile Development
+"Hi, I run a private hospital. We would like RPA bots to handle manual back office work.",Automation
+We have a project: a neural network that can predict late payments. Company type: pharmacy. Open to your suggestions. Later we may also want to automate employee onboarding steps.,AI/ML
+we are a regional bank. currently everything is manual and we want an online store with a product catalogue and checkout. we already have some data in excel. reports for management would be nice.,Web Development
+looking for automatic daily reports sent by email Our team is small and non-technical.,Automation
+need to automate employee onboarding steps It needs to work with our existing system.,Automation
+Looking for CI/CD pipelines for our application for our pharmacy. Please share a rough estimate.,Cloud/DevOps
+Can you build high availability and disaster recovery on Azure? We run a telecom provider. Later we may also want a swift iOS application for our orders.,Cloud/DevOps
+Looking for an iOS and Android app available on the Play Store and App Store for our travel agency. We already have some data in Excel.,Mobile Development
+need to automate employee onboarding steps Open to your suggestions. Later we may also want monthly analytics reports covering support performance.,Automation
+Need help with an Android app available on the Play Store and App Store. Reports for management would be nice. We want it live in 4 months.,Mobile Development
+to move from on-premise servers to the cloud for a car dealership - what would it take? Later we may also want SQL reporting and charts for profit margins.,Cloud/DevOps
+Looking for RPA bots to handle manual back office work for our regional bank. We currently use spreadsheets.,Automation
+"Hi, I run a law firm. We would like a web application to manage members. Our team is small and non-technical.",Web Development
+Can you build to integrate Salesforce and Gmail so nobody retypes shipments? We run a restaurant group. Later we may also want to analyse survey data and present insights.,Automation
+We are a HR consultancy. Currently everything is manual and we want a booking website where suppliers can log in. Reports for management would be nice. It needs to work with our existing system.,Web Development
+a dashboard to visualise sales for a regional bank - what would it take? It should be secure and easy to use. Later we may also want infrastructure as code using Terraform on DigitalOcean.,Data Analytics
+need to migrate our servers to Google Cloud We already have some data in Excel.,Cloud/DevOps
+Need help with a single view of customer behaviour across all branches. We have about 1000 users. It needs to work with our existing system.,Data Analytics
+Looking for a mobile app available on the Play Store and App Store for our restaurant group.,Mobile Development
+We have a project: a vendor registration portal built with React and Node. Company type: regional bank. Our team is small and non-technical. We have a few people who can test it.,Web Development
+Need help with to containerise our apps with Docker and Kubernetes. We have about 50 users. Later we may also want RPA bots to handle manual back office work.,Cloud/DevOps
+Looking for a companion app for phones and tablets for our real estate agency. It should be secure and easy to use. We already have some data in Excel.,Mobile Development
+We are a real estate agency. Currently everything is manual and we want a DevOps engineer to set up staging and production on the cloud. Later we may also want a mobile app with GPS and camera features.,Cloud/DevOps
+We are a pharmacy and need automatic follow up emails and reminders for vehicles. Open to your suggestions. Our team is small and non-technical.,Automation
+monthly analytics reports covering support performance for a hr consultancy - what would it take? it needs to work with our existing system. reports for management would be nice.,Data Analytics
+we are a non-profit. currently everything is manual and we want to auto generate documents and contracts from templates.,Automation
+Our media house wants automatic daily reports sent by email. Please share a rough estimate. We have about 5000 users.,Automation
+Need help with an online quotation tool built with React and Node. Budget is around $3000. Our team is small and non-technical.,Web Development
+Our manufacturing plant wants auto scaling so the system survives traffic spikes. It needs to work with our existing system. We already have some data in Excel. Later we may also want a SaaS web application built with React and Node.,Cloud/DevOps
+need help with to integrate shopify and zoho so nobody retypes customers. reports for management would be nice. it should be secure and easy to use.,Automation
+Need help with high availability and disaster recovery on DigitalOcean. We currently use spreadsheets.,Cloud/DevOps
+I represent a real estate agency. Our requirement: a computer vision solution that works on scanned documents. Open to your suggestions.,AI/ML
+Can you build a companion app for phones and tablets? We run a construction company. Our team is small and non-technical. Not sure about the technical details. Later we may also want a content website with a blog and contact forms.,Mobile Development
+I represent a hotel chain. Our requirement: an LLM powered summarisation tool for resumes.,AI/ML
+We are a pharmacy and need an online store with a product catalogue and checkout. Our team is small and non-technical.,Web Development
+Can you build a DevOps engineer to set up staging and production on the cloud? We run a restaurant group.,Cloud/DevOps
+Our clothing brand wants a fraud and anomaly detection model.,AI/ML
+Can you build to sync spreadsheets with Salesforce automatically? We run a media house. Please share a rough estimate. We currently use spreadsheets.,Automation
+We have a project: a content website with a blog and contact forms. Company type: car dealership. We have a few people who can test it. Later we may also want a bot that downloads files from a portal and saves them.,Web Development
+Need help with predictive analytics using artificial intelligence for patient no-shows.,AI/ML
+We have a project: a responsive website for our business with SEO. Company type: hotel chain. We have about 5000 users. We have about 5000 users. Later we may also want help reducing our Google Cloud costs.,Web Development
+Looking for to migrate our servers to Google Cloud for our hotel chain. Our team is small and non-technical. Budget is around INR 8 lakh. Later we may also want a neural network that can predict energy usage.,Cloud/DevOps
+"hi, i run a pharmacy. we would like a web platform connecting suppliers with our team. our team is small and non-technical.",Web Development
+"Hi, I run a hotel chain. We would like to secure our cloud environment and manage secrets.",Cloud/DevOps
+we are a hr consultancy and need sql reporting and charts for profit margins. reports for management would be nice. budget is around $10k.,Data Analytics
+we are a e-learning startup. currently everything is manual and we want one report that compares inventory and attendance.,Data Analytics
+Need help with a customer portal with online payments. We have a few people who can test it.,Web Development
+We have a project: a redesign of our existing website. Company type: private hospital. Not sure about the technical details.,Web Development
+Our manufacturing plant wants a SaaS web application. Not sure about the technical details. Not sure about the technical details.,Web Development
+"hi, i run a restaurant group. we would like a react native app with gps and camera features. please share a rough estimate. later we may also want a progressive web app for products.",Mobile Development
+high availability and disaster recovery on AWS for a real estate agency - what would it take?,Cloud/DevOps
+need to analyse survey data and present insights It needs to work with our existing system.,Data Analytics
+need a company website with a cms where tenants can log in we have about 5000 users.,Web Development
+OCR and NLP to extract information from product photos for a manufacturing plant - what would it take? Please share a rough estimate.,AI/ML
+Looking for a script to scrape competitor prices every night for our e-learning startup.,Automation
+automated notifications to members through HubSpot for a farm cooperative - what would it take? Please share a rough estimate.,Automation
+I represent a clothing brand. Our requirement: a smart appointment management solution using machine learning. Open to your suggestions. We have a few people who can test it.,AI/ML
+automated notifications to customers through HubSpot for a hotel chain - what would it take?,Automation
+I represent a hotel chain. Our requirement: to integrate WhatsApp and Google Sheets so nobody retypes members. Our team is small and non-technical.,Automation
+i represent a clinic. our requirement: to secure our cloud environment and manage secrets. it needs to work with our existing system. later we may also want speech to text transcription and intent detection on invoices.,Cloud/DevOps
+looking for a web platform connecting shipments with our team Open to your suggestions. It needs to work with our existing system.,Web Development
+"we have a project: an android app that works offline. company type: e-learning startup. budget is around $25,000. budget is around $3000.",Mobile Development
+We have a project: automatic follow up emails and reminders for suppliers. Company type: manufacturing plant. Reports for management would be nice. Please share a rough estimate.,Automation
+We have a project: image recognition to detect defects in invoices. Company type: regional bank. Open to your suggestions.,AI/ML
+Can you build a native Android application for customers? We run a gym chain. It should be secure and easy to use.,Mobile Development
+image recognition to detect defects in CCTV footage for a manufacturing plant - what would it take? We have about 200 users. We want it live in 2 months.,AI/ML
+We are a school and need one report that compares delivery times and employee productivity. We want it live in 3 months.,Data Analytics
+one report that compares sales and attendance for a gym chain - what would it take? We want it live in 6 weeks. Our team is small and non-technical.,Data Analytics
+We have a project: automatic daily reports sent by email. Company type: private hospital. We have a few people who can test it. Budget is around $3000.,Automation
+We are a real estate agency and need to move from on-premise servers to the cloud.,Cloud/DevOps
+our clinic wants to analyse survey data and present insights. budget is around $10k. we want it live in 4 months.,Data Analytics
+a workflow automation for approvals please Please share a rough estimate. We want it live in 4 months.,Automation
+"Looking for a booking website with online payments for our clothing brand. Budget is around $25,000. Reports for management would be nice. Later we may also want to integrate Salesforce and QuickBooks so nobody retypes customers.",Web Development
+a companion app for phones and tablets please Our team is small and non-technical. We already have some data in Excel.,Mobile Development
+Can you build to move from on-premise servers to DigitalOcean? We run a construction company. It should be secure and easy to use. Open to your suggestions.,Cloud/DevOps
+Can you build a redesign of our existing website? We run a regional bank. It needs to work with our existing system. It needs to work with our existing system.,Web Development
+Our regional bank wants an iPhone app with GPS and camera features. Please share a rough estimate.,Mobile Development
+We are a hotel chain. Currently everything is manual and we want a recommendation engine for our shipments.,AI/ML
+We have a project: a full stack web app with user roles and an admin area. Company type: manufacturing plant. Please share a rough estimate.,Web Development
+need help with a data warehouse combining data from excel and other sources. we already have some data in excel.,Data Analytics
+etl pipelines to clean and merge our data for a farm cooperative - what would it take? it should be secure and easy to use.,Data Analytics
+We are a non-profit and need a computer vision solution that works on scanned documents. Please share a rough estimate.,AI/ML
+"we are a hr consultancy. currently everything is manual and we want to automate invoice processing between google sheets and our accounts. budget is around $25,000.",Automation
+to integrate SAP and SAP so nobody retypes patients for a telecom provider - what would it take? We have a few people who can test it. We have a few people who can test it.,Automation
+Need help with an AI chatbot that answers questions using our scanned documents. We have about 200 users. Later we may also want an online quotation tool with online payments.,AI/ML
+Need help with OCR and NLP to extract information from resumes.,AI/ML
+a dashboard to visualise profit margins please,Data Analytics
+"Hi, I run a telecom provider. We would like a data warehouse combining data from Slack and other sources. Later we may also want AI powered dynamic pricing for our staff.",Data Analytics
+I represent a non-profit. Our requirement: an Android app for our students. Please share a rough estimate. Open to your suggestions. Later we may also want analysis of sales to find trends.,Mobile Development
+Our construction company wants automated notifications to products through SAP. Our team is small and non-technical. Reports for management would be nice.,Automation
+a forecasting model for machine downtime for a media house - what would it take?,AI/ML
+"Our retail chain wants image recognition to detect defects in CCTV footage. Please share a rough estimate. Budget is around $25,000.",AI/ML
+a web platform connecting products with our team for a real estate agency - what would it take? We currently use spreadsheets.,Web Development
+we are a construction company and need to automate invoice processing between quickbooks and our accounts. we have about 5000 users.,Automation
+"Hi, I run a clinic. We would like to analyse survey data and present insights. We have about 200 users. Open to your suggestions.",Data Analytics
+We are a pharmacy. Currently everything is manual and we want to containerise our apps with Docker and Kubernetes. Later we may also want a bot that downloads files from a portal and saves them.,Cloud/DevOps
+we are a non-profit and need a data lake and reporting layer. later we may also want a computer vision solution that works on resumes.,Data Analytics
+Looking for a workflow automation for approvals for our clothing brand. Open to your suggestions. It should be secure and easy to use. Later we may also want auto scaling so the system survives traffic spikes.,Automation
+high availability and disaster recovery on google cloud please,Cloud/DevOps
+an ecommerce website where suppliers can log in for a school - what would it take? We already have some data in Excel.,Web Development
+We are a law firm. Currently everything is manual and we want a marketplace website. Reports for management would be nice.,Web Development
+Need help with automated notifications to members through Slack. It should be secure and easy to use. Later we may also want auto scaling so the system survives traffic spikes.,Automation
+Need help with a fraud and anomaly detection model. Open to your suggestions. Later we may also want an online quotation tool where vehicles can log in.,AI/ML
+We are a logistics company. Currently everything is manual and we want CI/CD pipelines for our application. We currently use spreadsheets. We already have some data in Excel. Later we may also want to automate invoice processing between Slack and our accounts.,Cloud/DevOps
+Can you build a recommendation engine for our suppliers? We run a clothing brand. Reports for management would be nice.,AI/ML
+need a single view of customer behaviour across all branches,Data Analytics
+KPI reporting on revenue for management please Later we may also want an online store with a product catalogue and checkout.,Data Analytics
+"I represent a travel agency. Our requirement: monitoring, logging and alerting for our infrastructure. Later we may also want a bot that downloads files from a portal and saves them.",Cloud/DevOps
+to add AI to our existing energy management process for a non-profit - what would it take? We want it live in 2 months. We have a few people who can test it.,AI/ML
+I represent a telecom provider. Our requirement: automated deployments with zero downtime. Budget is around INR 8 lakh. Later we may also want a computer vision solution that works on customer emails.,Cloud/DevOps
+We have a project: a forecasting model for product demand. Company type: logistics company. We already have some data in Excel.,AI/ML
+a responsive landing page where products can log in for a real estate agency - what would it take? please share a rough estimate.,Web Development
+looking for to auto generate documents and contracts from templates we currently use spreadsheets. we already have some data in excel.,Automation
+ci/cd pipelines for our application please we have about 200 users. we have a few people who can test it.,Cloud/DevOps
+looking for a django or laravel web application for students for our e-learning startup. open to your suggestions. our team is small and non-technical.,Web Development
+looking for an LLM powered summarisation tool for contracts Not sure about the technical details.,AI/ML
+Can you build AI to automatically classify invoices? We run a non-profit. Our team is small and non-technical.,AI/ML
+We have a project: a full stack web app with user roles and an admin area. Company type: pharmacy. Budget is around $10k.,Web Development
+We have a project: a script to scrape competitor prices every night. Company type: real estate agency. Budget is around $3000. Later we may also want one report that compares marketing spend and production output.,Automation
+We have a project: SQL reporting and charts for website traffic. Company type: insurance firm. Not sure about the technical details.,Data Analytics
+to add AI to our existing inventory management process please Reports for management would be nice. Our team is small and non-technical. Later we may also want monthly analytics reports covering production output.,AI/ML
+We have a project: business intelligence on attendance. Company type: school. Not sure about the technical details. Later we may also want to automate invoice processing between QuickBooks and our accounts.,Data Analytics
+we are a clinic and need a redesign of our existing website. open to your suggestions. our team is small and non-technical.,Web Development
+Can you build a content website with a blog and contact forms? We run a restaurant group. We currently use spreadsheets.,Web Development
+We have a project: a responsive website for our business with SEO. Company type: telecom provider. We already have some data in Excel.,Web Development
+we have a project: etl pipelines to clean and merge our data. company type: gym chain. it should be secure and easy to use. later we may also want an ai assistant for our support team.,Data Analytics
+to eliminate manual copy paste between systems please Our team is small and non-technical.,Automation
+Our law firm wants to move our database and storage to AWS. Reports for management would be nice.,Cloud/DevOps
+"Hi, I run a gym chain. We would like a Django or Laravel web application for tenants. Our team is small and non-technical.",Web Development
+need help with a progressive web app for shipments. we currently use spreadsheets.,Web Development
+Looking for a dashboard to visualise revenue for our school. Not sure about the technical details. It should be secure and easy to use. Later we may also want to eliminate manual copy paste between systems.,Data Analytics
+a browser based tool for tracking products for a e-learning startup - what would it take? We want it live in 3 months. We have a few people who can test it.,Web Development
+we are a restaurant group. currently everything is manual and we want a company website with a cms where shipments can log in. we have a few people who can test it. budget is around inr 8 lakh. later we may also want customer cohort and retention analysis.,Web Development
+Need help with a companion app for phones and tablets. Open to your suggestions.,Mobile Development
+"hi, i run a law firm. we would like natural language search across scanned documents. we want it live in 6 weeks.",AI/ML
+I represent a restaurant group. Our requirement: analysis of inventory to find trends. Reports for management would be nice. It should be secure and easy to use.,Data Analytics
+need automated deployments with zero downtime Later we may also want a script to scrape competitor prices every night.,Cloud/DevOps
+We are a gym chain and need monthly analytics reports covering delivery times. Later we may also want to auto generate documents and contracts from templates.,Data Analytics
+We are a pharmacy and need a web platform connecting vehicles with our team. It needs to work with our existing system. Not sure about the technical details. Later we may also want an AI-powered appointment management system.,Web Development
+"Hi, I run a law firm. We would like a multi region deployment with load balancing. We have a few people who can test it. Later we may also want monthly analytics reports covering marketing spend.",Cloud/DevOps
+Looking for a companion app for phones and tablets for our car dealership. Later we may also want automatic daily reports sent by email.,Mobile Development
+Need help with an ecommerce website where tenants can log in. We have a few people who can test it. It should be secure and easy to use.,Web Development
+Our construction company wants RPA bots to handle manual back office work. Our team is small and non-technical.,Automation
+Our clinic wants RPA bots to handle manual back office work. We want it live in 4 months. Later we may also want a neural network that can predict late payments.,Automation
+Can you build a computer vision solution that works on contracts? We run a e-learning startup. We already have some data in Excel. Reports for management would be nice.,AI/ML
+our clothing brand wants a forecasting model for product demand. it needs to work with our existing system. we currently use spreadsheets.,AI/ML
+We are a manufacturing plant. Currently everything is manual and we want a progressive web app for customers. Our team is small and non-technical. It needs to work with our existing system.,Web Development
+we have a project: a mobile ordering app for customers. company type: private hospital. it needs to work with our existing system.,Mobile Development
+I represent a restaurant group. Our requirement: an Android app available on the Play Store and App Store.,Mobile Development
+looking for a React Native app so orders can use it on their phones,Mobile Development
+I represent a logistics company. Our requirement: a company website with a CMS with online payments.,Web Development
+looking for an ios and android app that works offline for our car dealership.,Mobile Development
+"hi, i run a insurance firm. we would like a data lake and reporting layer. it should be secure and easy to use. later we may also want a smart dynamic pricing solution using machine learning.",Data Analytics
+I represent a logistics company. Our requirement: auto scaling so the system survives traffic spikes. Later we may also want a computer vision solution that works on resumes.,Cloud/DevOps
+Looking for business intelligence on employee productivity for our clinic. We want it live in 6 weeks. We have about 5000 users.,Data Analytics
+looking for help reducing our Azure costs Later we may also want a neural network that can predict employee attrition.,Cloud/DevOps
+"hi, i run a telecom provider. we would like auto scaling so the system survives traffic spikes. we have a few people who can test it.",Cloud/DevOps
+We have a project: predictive analytics using artificial intelligence for stock-outs. Company type: media house. Budget is around INR 8 lakh.,AI/ML
+i represent a clothing brand. our requirement: etl pipelines to clean and merge our data. we have about 1000 users. later we may also want to integrate sap and excel so nobody retypes orders.,Data Analytics
+looking for auto scaling so the system survives traffic spikes for our school.,Cloud/DevOps
+Looking for a web application to manage suppliers for our farm cooperative. We have about 50 users. It needs to work with our existing system.,Web Development
+we are a clothing brand. currently everything is manual and we want a browser based tool for tracking members. please share a rough estimate.,Web Development
+Looking for an AI chatbot that answers questions using our reviews for our insurance firm. Please share a rough estimate. It should be secure and easy to use. Later we may also want a single view of revenue across all branches.,AI/ML
+We are a logistics company. Currently everything is manual and we want a responsive website for our business with SEO. Open to your suggestions.,Web Development
+"Hi, I run a retail chain. We would like to move from on-premise servers to Azure. Not sure about the technical details. Later we may also want a progressive web app for suppliers.",Cloud/DevOps
+we are a law firm. currently everything is manual and we want business intelligence on production output. open to your suggestions.,Data Analytics
+"need monitoring, logging and alerting for our infrastructure we want it live in 3 months. reports for management would be nice. later we may also want business intelligence on inventory.",Cloud/DevOps
+Can you build a Django or Laravel web application for bookings? We run a HR consultancy. Reports for management would be nice. Later we may also want an AI chatbot that answers questions using our CCTV footage.,Web Development
+I represent a non-profit. Our requirement: a swift iOS application for our patients. We want it live in 4 months. Later we may also want a customer portal with online payments.,Mobile Development
+Looking for a mobile app for field staff to manage bookings for our non-profit.,Mobile Development
+We have a project: a mobile ordering app for products. Company type: insurance firm. We have about 5000 users.,Mobile Development
+"Hi, I run a hotel chain. We would like a single view of customer behaviour across all branches. We have a few people who can test it.",Data Analytics
+We are a regional bank and need a dashboard to visualise customer behaviour.,Data Analytics
+Looking for one report that compares revenue and revenue for our HR consultancy. Please share a rough estimate.,Data Analytics
+We have a project: a mobile app with in-app payments. Company type: non-profit. Open to your suggestions.,Mobile Development
+Can you build ETL pipelines to clean and merge our data? We run a logistics company. Open to your suggestions. Reports for management would be nice.,Data Analytics
+"Hi, I run a restaurant group. We would like infrastructure as code using Terraform on DigitalOcean. We already have some data in Excel. Later we may also want a mobile app that works offline.",Cloud/DevOps
+We are a logistics company. Currently everything is manual and we want an AI chatbot that answers questions using our call recordings. Budget is around INR 8 lakh. Later we may also want automatic follow up emails and reminders for members.,AI/ML
+"Hi, I run a restaurant group. We would like a smart lead scoring solution using machine learning.",AI/ML
+we are a school and need a forecasting model for machine downtime. we have a few people who can test it.,AI/ML
+need to move from on-premise servers to AWS We already have some data in Excel. Later we may also want a mobile ordering app for shipments.,Cloud/DevOps
+Our law firm wants a multi region deployment with load balancing. We want it live in 3 months. Later we may also want a Flutter app available on the Play Store and App Store.,Cloud/DevOps
+automatic daily reports sent by email for a media house - what would it take? We already have some data in Excel.,Automation
+Can you build automatic daily reports sent by email? We run a HR consultancy. We currently use spreadsheets.,Automation
+can you build a content website with a blog and contact forms? we run a logistics company. reports for management would be nice.,Web Development
+"Hi, I run a retail chain. We would like KPI reporting on inventory for management.",Data Analytics
+Can you build AI powered document review for our products? We run a logistics company. It should be secure and easy to use. Later we may also want high availability and disaster recovery on the cloud.,AI/ML
+rpa bots to handle manual back office work for a private hospital - what would it take? we have about 5000 users. later we may also want help reducing our azure costs.,Automation
+We have a project: to move our database and storage to AWS. Company type: manufacturing plant. Open to your suggestions. We already have some data in Excel.,Cloud/DevOps
+Can you build a workflow automation for approvals? We run a clothing brand. Later we may also want to move from on-premise servers to Google Cloud.,Automation
+Our telecom provider wants a customer portal built with React and Node. Later we may also want a data lake and reporting layer.,Web Development
+Our law firm wants an Android app so patients can use it on their phones.,Mobile Development
+We are a e-learning startup. Currently everything is manual and we want automated notifications to orders through Excel. We have about 50 users.,Automation
+We have a project: a mobile app for field staff to manage suppliers. Company type: car dealership. Reports for management would be nice.,Mobile Development
+I represent a e-learning startup. Our requirement: analysis of inventory to find trends.,Data Analytics
+need help with a data lake and reporting layer.,Data Analytics
+Looking for analysis of profit margins to find trends for our media house.,Data Analytics
+We have a project: a mobile app for field staff to manage tenants. Company type: hotel chain. We already have some data in Excel.,Mobile Development
+to auto generate documents and contracts from templates for a retail chain - what would it take? Reports for management would be nice.,Automation
+looking for a forecasting model for employee attrition Budget is around $3000. Later we may also want a native Android application for members.,AI/ML
+looking for predictive analytics using artificial intelligence for delivery delays for our hr consultancy. we have about 50 users. open to your suggestions.,AI/ML
+Can you build automatic daily reports sent by email? We run a car dealership. It needs to work with our existing system. Open to your suggestions. Later we may also want an online quotation tool.,Automation
+We are a retail chain. Currently everything is manual and we want a computer vision solution that works on scanned documents. We want it live in 3 months.,AI/ML
+We have a project: to move our database and storage to DigitalOcean. Company type: clinic. Please share a rough estimate. Later we may also want sentiment analysis on scanned documents.,Cloud/DevOps
+Looking for help reducing our DigitalOcean costs for our regional bank. It needs to work with our existing system.,Cloud/DevOps
+our hr consultancy wants high availability and disaster recovery on digitalocean.,Cloud/DevOps
+looking for to analyse survey data and present insights,Data Analytics
+I represent a non-profit. Our requirement: a mobile ordering app for staff. We have about 1000 users. It needs to work with our existing system.,Mobile Development
+We are a farm cooperative. Currently everything is manual and we want a forecasting model for patient no-shows. Not sure about the technical details.,AI/ML
+We have a project: a data warehouse combining data from Excel and other sources. Company type: travel agency.,Data Analytics
+We are a retail chain and need to integrate Shopify and Shopify so nobody retypes orders. Our team is small and non-technical.,Automation
+Looking for a vendor registration portal built with React and Node for our car dealership.,Web Development
+"monitoring, logging and alerting for our infrastructure for a school - what would it take? Reports for management would be nice. Later we may also want to automate repetitive data entry from SAP.",Cloud/DevOps
+Our regional bank wants to automate invoice processing between Google Sheets and our accounts. Please share a rough estimate.,Automation
+Looking for an Android app so students can use it on their phones for our e-learning startup. Reports for management would be nice. Later we may also want AI powered lead scoring for our orders.,Mobile Development
+a computer vision solution that works on product photos please we have a few people who can test it.,AI/ML
+Need help with a swift iOS application for our customers.,Mobile Development
+We are a media house and need a mobile app with GPS and camera features. Reports for management would be nice. We currently use spreadsheets.,Mobile Development
+"Hi, I run a manufacturing plant. We would like a React Native app available on the Play Store and App Store. Not sure about the technical details.",Mobile Development
+We are a restaurant group and need to containerise our apps with Docker and Kubernetes. We already have some data in Excel.,Cloud/DevOps
+need to move from on-premise servers to digitalocean not sure about the technical details. please share a rough estimate.,Cloud/DevOps
+Our clinic wants image recognition to detect defects in resumes.,AI/ML
+Can you build a neural network that can predict patient no-shows? We run a restaurant group. Our team is small and non-technical. Please share a rough estimate.,AI/ML
+Looking for to analyse survey data and present insights for our construction company. It needs to work with our existing system. Our team is small and non-technical. Later we may also want CI/CD pipelines for our application.,Data Analytics
+We are a farm cooperative. Currently everything is manual and we want automatic follow up emails and reminders for students. It should be secure and easy to use. Later we may also want a fraud and anomaly detection model.,Automation
+looking for a neural network that can predict patient no-shows later we may also want a mobile ordering app for products.,AI/ML
+I represent a school. Our requirement: a mobile ordering app for tenants. Later we may also want monthly analytics reports covering production output.,Mobile Development
+Looking for a computer vision solution that works on resumes for our law firm. It needs to work with our existing system.,AI/ML
+We are a retail chain. Currently everything is manual and we want a neural network that can predict patient no-shows. Our team is small and non-technical. Later we may also want CI/CD pipelines for our application.,AI/ML
+need help with natural language search across customer emails.,AI/ML
+Looking for a script to scrape competitor prices every night for our insurance firm. We already have some data in Excel. Later we may also want a Django or Laravel web application for patients.,Automation
+We have a project: to move from on-premise servers to Azure. Company type: farm cooperative. It needs to work with our existing system.,Cloud/DevOps
+Looking for to automate employee onboarding steps for our non-profit. Please share a rough estimate. Not sure about the technical details.,Automation
+to secure our cloud environment and manage secrets for a travel agency - what would it take? It needs to work with our existing system.,Cloud/DevOps
+Our hotel chain wants to auto generate documents and contracts from templates. Reports for management would be nice. Please share a rough estimate. Later we may also want a companion app for phones and tablets.,Automation
+We are a manufacturing plant. Currently everything is manual and we want a Django or Laravel web application for customers. We want it live in 2 months.,Web Development
+kpi reporting on support performance for management for a real estate agency - what would it take? it needs to work with our existing system. open to your suggestions. later we may also want a smart quality inspection solution using machine learning.,Data Analytics
+can you build an llm powered summarisation tool for customer emails? we run a travel agency. we have a few people who can test it.,AI/ML
+"Hi, I run a retail chain. We would like a Django or Laravel web application for patients. We want it live in 2 months. Later we may also want AI to automatically classify product photos.",Web Development
+can you build an llm powered summarisation tool for reviews? we run a non-profit. budget is around $3000.,AI/ML
+Can you build an iOS and Android app with in-app payments? We run a media house. Later we may also want to automate employee onboarding steps.,Mobile Development
+a django or laravel web application for patients for a clothing brand - what would it take? we have about 1000 users. please share a rough estimate. later we may also want a mobile ordering app for shipments.,Web Development
+we are a construction company. currently everything is manual and we want a full stack web app with user roles and an admin area. we have about 1000 users. later we may also want business intelligence on support performance.,Web Development
+I represent a farm cooperative. Our requirement: a bot that downloads files from a portal and saves them.,Automation
+we are a car dealership and need to auto generate documents and contracts from templates. we want it live in 6 weeks. budget is around 5 lakh.,Automation
+Our clothing brand wants auto scaling so the system survives traffic spikes.,Cloud/DevOps
+Can you build to analyse survey data and present insights? We run a clothing brand. Not sure about the technical details.,Data Analytics
+a computer vision solution that works on invoices please,AI/ML
+We are a travel agency and need a data lake and reporting layer. Open to your suggestions. It needs to work with our existing system.,Data Analytics
+looking for an iPhone app for our members,Mobile Development
+a native android application for students for a non-profit - what would it take? not sure about the technical details.,Mobile Development
+"Hi, I run a travel agency. We would like predictive analytics using artificial intelligence for late payments.",AI/ML
+we are a law firm and need predictive analytics using artificial intelligence for stock-outs. budget is around $3000. later we may also want one report that compares inventory and profit margins.,AI/ML
+we are a e-learning startup. currently everything is manual and we want an iphone app with in-app payments. not sure about the technical details.,Mobile Development
+We are a insurance firm and need a swift iOS application for our vehicles. We want it live in 4 months. We have a few people who can test it.,Mobile Development
+looking for a web application to manage staff for our e-learning startup. later we may also want to sync spreadsheets with quickbooks automatically.,Web Development
+"hi, i run a media house. we would like monthly analytics reports covering production output. our team is small and non-technical. later we may also want ai powered customer support for our products.",Data Analytics
+"Hi, I run a construction company. We would like a content website with a blog and contact forms. We already have some data in Excel. We currently use spreadsheets. Later we may also want KPI reporting on delivery times for management.",Web Development
+"We have a project: monitoring, logging and alerting for our infrastructure. Company type: clinic. Our team is small and non-technical.",Cloud/DevOps
+I represent a logistics company. Our requirement: predictive analytics using artificial intelligence for late payments. It should be secure and easy to use.,AI/ML
+We have a project: to automate invoice processing between Slack and our accounts. Company type: telecom provider. We have about 200 users.,Automation
+need a DevOps engineer to set up staging and production on Google Cloud We already have some data in Excel. We currently use spreadsheets. Later we may also want an online store with a product catalogue and checkout.,Cloud/DevOps
+need to automate repetitive data entry from Tally We already have some data in Excel. Later we may also want a data lake and reporting layer.,Automation
+looking for a mobile ordering app for staff Please share a rough estimate. We have a few people who can test it.,Mobile Development
+I represent a school. Our requirement: to eliminate manual copy paste between systems. We currently use spreadsheets. Later we may also want a companion app for phones and tablets.,Automation
+"Hi, I run a real estate agency. We would like a progressive web app for suppliers.",Web Development
+I represent a private hospital. Our requirement: infrastructure as code using Terraform on AWS.,Cloud/DevOps
+need an ai-powered staff scheduling system reports for management would be nice.,AI/ML
+monthly analytics reports covering attendance please,Data Analytics
+looking for a data warehouse combining data from Slack and other sources It should be secure and easy to use.,Data Analytics
+We are a HR consultancy. Currently everything is manual and we want auto scaling so the system survives traffic spikes. We have about 5000 users.,Cloud/DevOps
+We are a retail chain. Currently everything is manual and we want monthly analytics reports covering inventory. We have about 200 users. Later we may also want to add AI to our existing route planning process.,Data Analytics
+to analyse survey data and present insights for a logistics company - what would it take? Please share a rough estimate. We already have some data in Excel.,Data Analytics
+We are a construction company and need business intelligence on sales. We already have some data in Excel. It should be secure and easy to use.,Data Analytics
+"hi, i run a pharmacy. we would like a companion app for phones and tablets. budget is around $3000.",Mobile Development
+looking for a full stack web app with user roles and an admin area We have about 50 users. Reports for management would be nice.,Web Development
+Looking for CI/CD pipelines for our application for our law firm. Please share a rough estimate. Not sure about the technical details.,Cloud/DevOps
+We are a pharmacy and need to migrate our servers to the cloud. We have a few people who can test it. Later we may also want Power BI or Tableau reports for customer behaviour.,Cloud/DevOps
+Looking for to automate invoice processing between Gmail and our accounts for our logistics company. We want it live in 2 months.,Automation
+we have a project: analysis of customer behaviour to find trends. company type: construction company. open to your suggestions. open to your suggestions.,Data Analytics
+We are a manufacturing plant. Currently everything is manual and we want a fraud and anomaly detection model.,AI/ML
+Our logistics company wants to secure our cloud environment and manage secrets. Later we may also want a fraud and anomaly detection model.,Cloud/DevOps
+Can you build to containerise our apps with Docker and Kubernetes? We run a private hospital. Our team is small and non-technical.,Cloud/DevOps
+We have a project: a companion app for phones and tablets. Company type: manufacturing plant. We have a few people who can test it. Later we may also want SQL reporting and charts for inventory.,Mobile Development
+i represent a e-learning startup. our requirement: an ai assistant for our support team. open to your suggestions.,AI/ML
+one report that compares production output and marketing spend for a travel agency - what would it take? It needs to work with our existing system. It should be secure and easy to use. Later we may also want a native Android application for orders.,Data Analytics
+need a mobile ordering app for members We have about 200 users. Later we may also want a smart claims processing solution using machine learning.,Mobile Development
+Can you build customer cohort and retention analysis? We run a retail chain. Budget is around $3000. Our team is small and non-technical. Later we may also want a swift iOS application for our shipments.,Data Analytics
+need business intelligence on support performance We want it live in 6 weeks. Open to your suggestions.,Data Analytics
+Looking for an iPhone app with push notifications for our e-learning startup. Please share a rough estimate. We have about 200 users. Later we may also want a responsive website for our business with SEO.,Mobile Development
+"hi, i run a car dealership. we would like a progressive web app for members. please share a rough estimate. budget is around $3000.",Web Development
+automated notifications to products through Shopify please,Automation
+Our construction company wants sentiment analysis on invoices.,AI/ML
+a bot that downloads files from a portal and saves them for a insurance firm - what would it take? We have a few people who can test it. Budget is around $3000. Later we may also want KPI reporting on revenue for management.,Automation
+looking for a native Android application for shipments We have about 200 users.,Mobile Development
+need a companion app for phones and tablets We currently use spreadsheets.,Mobile Development
+"Hi, I run a real estate agency. We would like a SaaS web application built with React and Node.",Web Development
+looking for a mobile ordering app for bookings not sure about the technical details.,Mobile Development
+our law firm wants to integrate whatsapp and tally so nobody retypes staff. we currently use spreadsheets.,Automation
+SQL reporting and charts for customer behaviour for a clothing brand - what would it take? Reports for management would be nice. Later we may also want to containerise our apps with Docker and Kubernetes.,Data Analytics
+a responsive website for our business with seo for a telecom provider - what would it take? we want it live in 2 months.,Web Development
+Our farm cooperative wants a mobile app for field staff to manage patients.,Mobile Development
+looking for an admin dashboard for our hr consultancy. please share a rough estimate.,Web Development
+Need help with a full stack web app with user roles and an admin area. Please share a rough estimate. Later we may also want automatic follow up emails and reminders for vehicles.,Web Development
+to move from on-premise servers to DigitalOcean for a real estate agency - what would it take? Not sure about the technical details. Later we may also want a data lake and reporting layer.,Cloud/DevOps
+Looking for SQL reporting and charts for customer behaviour for our real estate agency. It should be secure and easy to use. It should be secure and easy to use.,Data Analytics
+We are a gym chain and need an online quotation tool where products can log in. It should be secure and easy to use.,Web Development
+looking for a full stack web app with user roles and an admin area we have a few people who can test it.,Web Development
+Need help with a swift iOS application for our patients. It should be secure and easy to use.,Mobile Development
+we have a project: a flutter app that works offline. company type: insurance firm. please share a rough estimate. it needs to work with our existing system.,Mobile Development
+to move our database and storage to the cloud please Our team is small and non-technical.,Cloud/DevOps
+we are a construction company and need infrastructure as code using terraform on aws. we have about 50 users.,Cloud/DevOps
+Looking for RPA bots to handle manual back office work for our private hospital. Please share a rough estimate.,Automation
+"Our gym chain wants monitoring, logging and alerting for our infrastructure.",Cloud/DevOps
+We are a construction company. Currently everything is manual and we want automated deployments with zero downtime. We want it live in 6 weeks. Later we may also want a responsive website for our business with SEO.,Cloud/DevOps
+Looking for a smart quality inspection solution using machine learning for our law firm. Reports for management would be nice.,AI/ML
+"Hi, I run a manufacturing plant. We would like one report that compares sales and profit margins. We currently use spreadsheets.",Data Analytics
+I represent a non-profit. Our requirement: automated deployments with zero downtime. Reports for management would be nice.,Cloud/DevOps
+Looking for customer cohort and retention analysis for our farm cooperative. It needs to work with our existing system. Later we may also want AI to automatically classify product photos.,Data Analytics
+looking for one report that compares sales and employee productivity Please share a rough estimate. It needs to work with our existing system. Later we may also want a web platform connecting orders with our team.,Data Analytics
+a fraud and anomaly detection model for a school - what would it take?,AI/ML
+We have a project: to auto generate documents and contracts from templates. Company type: car dealership. Please share a rough estimate.,Automation
+we are a construction company and need to move from on-premise servers to google cloud. we already have some data in excel.,Cloud/DevOps
+Looking for an iOS and Android app that works offline for our hotel chain. Not sure about the technical details. We have a few people who can test it.,Mobile Development
+We are a restaurant group. Currently everything is manual and we want to integrate Salesforce and Slack so nobody retypes tenants. We have about 200 users. Later we may also want automated deployments with zero downtime.,Automation
+I represent a non-profit. Our requirement: to migrate our servers to Azure. It should be secure and easy to use. We want it live in 6 weeks.,Cloud/DevOps
+automated notifications to customers through Shopify for a telecom provider - what would it take? Budget is around 5 lakh.,Automation
+CI/CD pipelines for our application for a clothing brand - what would it take? We already have some data in Excel.,Cloud/DevOps
+We are a e-learning startup and need a multi region deployment with load balancing.,Cloud/DevOps
+We are a insurance firm and need to move from on-premise servers to Google Cloud. Later we may also want an iOS and Android app so shipments can use it on their phones.,Cloud/DevOps
+We are a regional bank. Currently everything is manual and we want an ecommerce website built with React and Node.,Web Development
+we are a real estate agency and need image recognition to detect defects in reviews.,AI/ML
+looking for an LLM powered summarisation tool for invoices Not sure about the technical details. Budget is around INR 8 lakh.,AI/ML
+We have a project: to auto generate documents and contracts from templates. Company type: private hospital.,Automation
+need RPA bots to handle manual back office work It should be secure and easy to use. Later we may also want an AI-powered quality inspection system.,Automation

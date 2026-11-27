@@ -1,0 +1,61 @@
+text,category
+"hey, we get like 500 support emails a day and my team is drowning. can something read them and suggest replies automatically? maybe using that chatgpt kind of tech",AI/ML
+Our warehouse cameras record everything but nobody watches it. Is it possible to detect when forklifts get too close to people?,AI/ML
+We need to figure out which of our subscribers are about to cancel before they actually do. We have 3 years of billing history.,AI/ML
+"Looking for a smart system that reads scanned contracts and pulls out dates, parties and payment terms.",AI/ML
+I run an online fashion shop. Customers keep asking 'what goes with this?' Can we show suggestions based on what people bought together and browsed?,AI/ML
+"machine learning model to estimate used car prices from photos and specs, for our dealership",AI/ML
+Our factory machines break down randomly. We have vibration and temperature sensor logs. Can we get warnings a few days before failure?,AI/ML
+We want a voice assistant for our call center that transcribes calls and flags angry customers in real time.,AI/ML
+Can your team build something that checks insurance claim photos for fake or edited damage?,AI/ML
+need an internal Q&A bot on top of our 2000 page policy manuals so HR stops answering the same questions,AI/ML
+"Our restaurant has no website at all. Need something with menu, photos, table reservation and Google Maps, nothing fancy.",Web Development
+We sell handmade candles. Want an online store where people can pay by card and we manage orders from a simple backend.,Web Development
+"I want to build a platform where freelance tutors list their profiles and students can search, book and pay. Think of a marketplace.",Web Development
+"Our current site was built in 2012 and looks terrible on phones. Redesign and make it fast, SEO friendly, with a blog.",Web Development
+"Customer portal where clients log in, see invoices, download documents and raise support tickets.",Web Development
+"We need a SaaS tool in the browser for gyms to manage memberships and class schedules, with monthly subscription billing.",Web Development
+"Landing page for our new product launch, with email signup form and pricing section. Need it within a week.",Web Development
+"Web based job board for construction workers, with employer accounts and application tracking",Web Development
+"A hospital wants an online portal where patients can view reports and book doctors. Browser only, no app.",Web Development
+"Build an admin panel for our inventory team to add products, bulk upload CSVs and see order status.",Web Development
+"We want an app for our delivery riders on Android, they should see orders, navigate and mark delivered. Many have cheap phones and bad internet.",Mobile Development
+"Iphone and android app for our yoga studio, class booking, push reminders and membership QR code.",Mobile Development
+Need a mobile application for farmers to check crop prices and weather in Hindi. Must work with poor network.,Mobile Development
+Our sales reps visit shops all day. They need an app to take orders offline and sync later.,Mobile Development
+"Looking for flutter developer to build a food ordering app for our cafe chain, live on play store and app store",Mobile Development
+"A kids learning app with games and progress tracking for parents, tablets and phones.",Mobile Development
+Can you make a ride sharing style app for our university campus shuttle? students see the bus on a map.,Mobile Development
+Personal finance app where users scan receipts with the phone camera and track monthly spending,Mobile Development
+We need a companion app for our smart water bottle that connects over bluetooth and logs how much you drink.,Mobile Development
+"Field inspectors want to fill checklists, take photos and sign on a tablet at remote sites, then upload when back online.",Mobile Development
+Our app runs on one old server in the office and it crashes whenever the power goes. We want to move it to the cloud properly.,Cloud/DevOps
+Deployments take our team half a day and are done manually over FTP. Need automated pipelines and rollbacks.,Cloud/DevOps
+AWS bill doubled last quarter and nobody knows why. Need someone to audit and optimize it.,Cloud/DevOps
+"We have microservices on Kubernetes but monitoring is basically nonexistent. Want dashboards, logs and alerts on-call can use.",Cloud/DevOps
+"Need help setting up staging and production environments using Terraform, we're on Azure.",Cloud/DevOps
+"Our SaaS must be available across two regions with failover and daily backups, compliance auditors asked for it.",Cloud/DevOps
+Looking for DevOps consultant to dockerize a legacy PHP monolith and set up GitHub Actions.,Cloud/DevOps
+Website goes down every time we run a promotion. Need autoscaling and a load balancer setup.,Cloud/DevOps
+"Security team wants us to lock down our GCP projects, IAM roles and secrets management",Cloud/DevOps
+migrate our MySQL database and file storage from on-prem to the cloud with minimal downtime,Cloud/DevOps
+Every Monday my assistant copies numbers from 5 supplier emails into an excel sheet. Can this be done automatically?,Automation
+"We want leads from our website form to automatically go into the CRM, get a welcome email and notify the sales team on Slack.",Automation
+"bot that logs into a government portal daily, downloads the tax notices and saves them to our drive",Automation
+"Our invoices are PDF attachments. Need them picked up, entered into Tally and approval requests sent to managers.",Automation
+"Employee onboarding involves 15 manual steps across HR, IT and payroll. Streamline it with workflows.",Automation
+Scrape competitor product prices from 10 websites every night and update our price list.,Automation
+"Automatic WhatsApp reminders to patients 1 day before appointments, and reschedule if they reply.",Automation
+We reconcile bank statements by hand every month end. Script it please.,Automation
+"Generate customer contracts automatically from a template when a deal is marked won, and send for e-signature",Automation
+Sync orders between Shopify and our warehouse system without anyone retyping.,Automation
+"Management wants a single view of sales across 12 branches, currently each sends an Excel file. Need dashboards updating daily.",Data Analytics
+"We run ads on Google, Facebook and LinkedIn and can't tell which gives the best return. Want one report.",Data Analytics
+"Need a data warehouse that pulls from our ERP, CRM and website analytics so analysts can write SQL.",Data Analytics
+"analyse 3 years of customer survey responses and tell us the main themes and trends, with charts",Data Analytics
+Create Power BI reports for hospital bed occupancy and average patient waiting time.,Data Analytics
+"Our HR wants attrition analysis by department, tenure and manager, updated monthly.",Data Analytics
+Help us understand customer cohorts and repeat purchase rates for our online store.,Data Analytics
+Build ETL pipelines to clean and combine data from our POS systems into one database for reporting.,Data Analytics
+School wants a dashboard to track attendance and exam performance per class and spot trends.,Data Analytics
+"Weekly KPI report for the CEO: revenue, churn, support tickets, delivery times. Currently built manually in PowerPoint.",Data Analytics
